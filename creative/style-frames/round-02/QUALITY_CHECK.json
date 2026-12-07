@@ -1,0 +1,99 @@
+{
+  "videos": [
+    {
+      "id": "MC01",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30.0,
+      "duration": 8.0,
+      "decoded_frames": 240,
+      "distinct_decoded_frames": 208,
+      "full_decode_passed": true
+    },
+    {
+      "id": "MC02",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30.0,
+      "duration": 8.0,
+      "decoded_frames": 240,
+      "distinct_decoded_frames": 227,
+      "full_decode_passed": true
+    },
+    {
+      "id": "MC03",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "fps": 30.0,
+      "duration": 8.0,
+      "decoded_frames": 240,
+      "distinct_decoded_frames": 234,
+      "full_decode_passed": true
+    }
+  ],
+  "determinism": [
+    {
+      "id": "MC01",
+      "reverse_seek_pixel_identity": true,
+      "checked_frames": [
+        0,
+        60,
+        120,
+        180,
+        239
+      ]
+    },
+    {
+      "id": "MC02",
+      "reverse_seek_pixel_identity": true,
+      "checked_frames": [
+        0,
+        60,
+        120,
+        180,
+        239
+      ]
+    },
+    {
+      "id": "MC03",
+      "reverse_seek_pixel_identity": true,
+      "checked_frames": [
+        0,
+        60,
+        120,
+        180,
+        239
+      ]
+    }
+  ],
+  "native_review_video_playback": [
+    {
+      "duration": 8,
+      "width": 1920,
+      "height": 1080,
+      "advanced": true
+    },
+    {
+      "duration": 8,
+      "width": 1920,
+      "height": 1080,
+      "advanced": true
+    },
+    {
+      "duration": 8,
+      "width": 1920,
+      "height": 1080,
+      "advanced": true
+    }
+  ],
+  "round_01_files_unchanged": 28,
+  "static_dimensions_passed": true,
+  "offline_review_links_passed": 53,
+  "ffmpeg_version": "ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers"
+}

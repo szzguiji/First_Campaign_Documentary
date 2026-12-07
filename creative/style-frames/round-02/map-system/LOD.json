@@ -1,0 +1,58 @@
+{
+  "projection": "+proj=lcc +lat_1=33 +lat_2=45 +lat_0=38 +lon_0=127.5 +datum=WGS84 +units=m +no_defs",
+  "base_pixels_per_metre": 0.00074,
+  "levels": {
+    "overview": {
+      "zoom": 1.0,
+      "center": [
+        127.5,
+        38.0
+      ],
+      "origin": [
+        1080,
+        500
+      ],
+      "title": "朝鲜半岛",
+      "subtitle": "大陆与海洋之间",
+      "grid": 2,
+      "city": 34,
+      "river": 4.6,
+      "parallel": 2.5
+    },
+    "regional": {
+      "zoom": 1.85,
+      "center": [
+        126.3,
+        40.1
+      ],
+      "origin": [
+        1090,
+        525
+      ],
+      "title": "鸭绿江与半岛北部",
+      "subtitle": "区域尺度 · 地理背景",
+      "grid": 1,
+      "city": 34,
+      "river": 4.8,
+      "parallel": 2.3
+    },
+    "local": {
+      "zoom": 3.2,
+      "center": [
+        125.8,
+        40.85
+      ],
+      "origin": [
+        1110,
+        525
+      ],
+      "title": "鸭绿江局部",
+      "subtitle": "局部尺度 · 概化水系",
+      "grid": 0.5,
+      "city": 34,
+      "river": 5.2,
+      "parallel": 2.3
+    }
+  },
+  "rule": "Uniform geographic camera scaling only; screen-space text and strokes remain stable. No invented extra detail at local level."
+}

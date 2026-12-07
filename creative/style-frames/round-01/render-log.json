@@ -1,0 +1,37 @@
+{
+  "renderer": "Chromium headless, local SVG with embedded WOFF2 fonts",
+  "frames": [
+    {
+      "id": "SF01-A",
+      "size": [
+        1920,
+        1080
+      ],
+      "rendered": true
+    },
+    {
+      "id": "SF01-B",
+      "size": [
+        1920,
+        1080
+      ],
+      "rendered": true
+    },
+    {
+      "id": "SF02-A",
+      "size": [
+        1920,
+        1080
+      ],
+      "rendered": true
+    },
+    {
+      "id": "SF02-B",
+      "size": [
+        1920,
+        1080
+      ],
+      "rendered": true
+    }
+  ]
+}

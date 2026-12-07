@@ -1,0 +1,82 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "fonts": {
+    "SF01-A": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 18096
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 3444
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 2712
+      }
+    },
+    "SF01-B": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 14924
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 5560
+      }
+    },
+    "SF02-A": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 22844
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 3288
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 4808
+      }
+    },
+    "map-system/SF02-A-regional": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 21672
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 4052
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 2488
+      }
+    },
+    "map-system/SF02-A-local": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 22880
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 3012
+      }
+    },
+    "SF02-B": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 17656
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 16304
+      }
+    }
+  },
+  "projection": "+proj=lcc +lat_1=33 +lat_2=45 +lat_0=38 +lon_0=127.5 +datum=WGS84 +units=m +no_defs",
+  "round_01_untouched": true
+}

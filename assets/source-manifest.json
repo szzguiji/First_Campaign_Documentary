@@ -1,0 +1,86 @@
+[
+  {
+    "path": "assets/fonts/NotoSansCJKsc-Regular.otf",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Regular.otf",
+    "sha256": "2c76254f6fc379fddfce0a7e84fb5385bb135d3e399294f6eeb6680d0365b74b",
+    "bytes": 16437364,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/fonts/NotoSansCJKsc-Bold.otf",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/OTF/SimplifiedChinese/NotoSansCJKsc-Bold.otf",
+    "sha256": "b5f0d1a190a7f9b43c310a8850630af12553df32c4c050543f9059732d9b4c0a",
+    "bytes": 17002248,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/fonts/NotoSerifCJKsc-Regular.otf",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Serif/OTF/SimplifiedChinese/NotoSerifCJKsc-Regular.otf",
+    "sha256": "2a2eae2628df83556c54018c41e20fa532c1b862c5256ae8b3f23feb918d12ca",
+    "bytes": 24543080,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/fonts/OFL-Sans.txt",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Sans/LICENSE",
+    "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "bytes": 4301,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/fonts/OFL-Serif.txt",
+    "url": "https://raw.githubusercontent.com/notofonts/noto-cjk/main/Serif/LICENSE",
+    "sha256": "6a73f9541c2de74158c0e7cf6b0a58ef774f5a780bf191f2d7ec9cc53efe2bf2",
+    "bytes": 4301,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/geodata/ne_10m_land.zip",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_land.zip",
+    "sha256": "e547d749445eaa0964aba76738090ec88f5e63c4585122170f98c67a7ea922dc",
+    "bytes": 3269070,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/geodata/ne_10m_rivers_lake_centerlines.zip",
+    "url": "https://naturalearth.s3.amazonaws.com/10m_physical/ne_10m_rivers_lake_centerlines.zip",
+    "sha256": "ded71b01870855ccfe19b51f2ec14c9bb48fae23c0e9f3c11974d426433b5c38",
+    "bytes": 2079507,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/archive/67-7417.jpg",
+    "url": "https://catalog.archives.gov/medialz/presidential-libraries/truman/photographs/67/67-7417.jpg",
+    "sha256": "821ee8785b3dde1bc11b7de687f40b6353597d6bd5b270d86b906f9bbf9ae231",
+    "bytes": 231128,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/sources/truman-67-7417.html",
+    "url": "https://www.trumanlibrary.gov/photograph-records/67-7417",
+    "sha256": "612e932f5da48e5994cfb1a0d191cb0c9873c2b9997847902f06b850602a78ac",
+    "bytes": 1045234,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/sources/natural-earth-terms.html",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "sha256": "51928412c091f35e55609230449f1314c881d578ad81fb76ff83db118a7ddf33",
+    "bytes": 38013,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/sources/natural-earth-physical.html",
+    "url": "https://www.naturalearthdata.com/downloads/10m-physical-vectors/",
+    "sha256": "28eea72e78c51e028b1649d5d5bc1c5edc861b24ef852f121a1b3a0677c9b77b",
+    "bytes": 70268,
+    "access_date": "2026-12-07"
+  },
+  {
+    "path": "assets/sources/anzac-geography.html",
+    "url": "https://anzacportal.dva.gov.au/wars-and-missions/korean-war/strategic-map",
+    "access_date": "2026-12-07",
+    "status": "Verified using web browser research tool; HTML download unavailable",
+    "download_error": "TimeoutError"
+  }
+]

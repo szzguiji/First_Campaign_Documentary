@@ -1,0 +1,107 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "projection": "+proj=lcc +lat_1=33 +lat_2=45 +lat_0=38 +lon_0=127.5 +datum=WGS84 +units=m +no_defs",
+  "shared_map_scale_pixels_per_metre": 0.00068,
+  "origins": {
+    "SF02-A": [
+      1080,
+      475
+    ],
+    "SF02-B": [
+      1040,
+      510
+    ]
+  },
+  "geographic_layers": [
+    "modern land/coastline",
+    "modern Yalu hydrography",
+    "computed 38N parallel"
+  ],
+  "places": [
+    {
+      "label": "平壤",
+      "lon": 125.75,
+      "lat": 39.0
+    },
+    {
+      "label": "汉城",
+      "lon": 126.9667,
+      "lat": 37.5667
+    }
+  ],
+  "river_records": [
+    {
+      "name": "Yalu",
+      "points": 26,
+      "bbox": [
+        124.959228515625,
+        40.45392487186912,
+        125.33642578125,
+        40.65082428593162
+      ]
+    },
+    {
+      "name": "Yalu",
+      "points": 282,
+      "bbox": [
+        124.37021484375003,
+        40.098260809369116,
+        128.302734375,
+        41.91749909061912
+      ]
+    }
+  ],
+  "fonts": {
+    "SF01-A": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 14840
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 3428
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 3740
+      }
+    },
+    "SF01-B": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 14444
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 8060
+      }
+    },
+    "SF02-A": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 23060
+      },
+      "bold": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 2500
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 4808
+      }
+    },
+    "SF02-B": {
+      "sans": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 19728
+      },
+      "serif": {
+        "glyph_coverage": "all used characters present",
+        "embedded_bytes": 16312
+      }
+    }
+  }
+}

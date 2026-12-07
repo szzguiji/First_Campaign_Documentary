@@ -1,0 +1,15 @@
+{
+  "fps": 30,
+  "frames": 240,
+  "duration_seconds": 8,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "concepts": {
+    "MC01": "线的译法",
+    "MC02": "折页里的半岛",
+    "MC03": "未抵达的句号"
+  },
+  "mapping": "All true geographic geometry uses the unchanged shared Lambert projection. Morphing states are explicitly abstract and shown without a map."
+}

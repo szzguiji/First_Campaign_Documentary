@@ -1,0 +1,35 @@
+{
+  "frames": [
+    {
+      "frame": "SF01-A",
+      "dimensions": "1920x1080",
+      "PNG_valid": true,
+      "editable_text": true,
+      "images_embedded": true
+    },
+    {
+      "frame": "SF01-B",
+      "dimensions": "1920x1080",
+      "PNG_valid": true,
+      "editable_text": true,
+      "images_embedded": true
+    },
+    {
+      "frame": "SF02-A",
+      "dimensions": "1920x1080",
+      "PNG_valid": true,
+      "editable_text": true,
+      "images_embedded": true
+    },
+    {
+      "frame": "SF02-B",
+      "dimensions": "1920x1080",
+      "PNG_valid": true,
+      "editable_text": true,
+      "images_embedded": true
+    }
+  ],
+  "review_local_links_checked": 20,
+  "review_page_screenshot": "preview/review-page.png",
+  "runtime_network_required": false
+}
