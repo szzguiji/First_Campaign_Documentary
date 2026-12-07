@@ -19,3 +19,20 @@
 局部样张仍是1:1000万概化数据的放大展示，只适合视觉体系验证。如果未来镜头需要桥梁、渡口、山脊、战术道路等内容，必须先取得更高精度且符合历史日期的来源。
 
 [全景](../preview/SF02-A.png) · [区域](../preview/SF02-A-regional.png) · [局部](../preview/SF02-A-local.png) · [三尺度拼版](../preview/map-levels.png) · [参数文件](LOD.json)
+
+
+## 鸭绿江水系要素分类（2026-12-07审计）
+
+原始 Natural Earth Rivers + Lake Centerlines 5.0.0 中，name=Yalu 的几何包括：
+- River：两个线段，251与31个节点；
+- Lake Centerline：一个线段，26个节点。
+
+三个线段通过原始端点连接，去除两处重复端点后为306个顶点的连续路径。构建脚本必须按 featurecla 分类，不得把 Lake Centerline 混入可标注的 River 特征。
+
+符号规则：
+- River：蓝色实线；
+- Lake Centerline：蓝色虚线；
+- 鸭绿江名称标签只锚定在 River 特征；
+- 动态连续路径可拼接三段，但真实地图阶段必须保留虚线区别。
+
+这套数据仍是1:10m现代概化数据。局部镜头不能据此解释1950年的精细河道、渡口、桥梁、道路或战术地形。
