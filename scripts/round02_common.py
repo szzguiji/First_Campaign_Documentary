@@ -96,19 +96,70 @@ for shape in shapefile.Reader(str(ROOT/'assets/geodata/ne_10m_land/ne_10m_land')
         if len(pts)>2: LAND.append(pts)
 
 RIVERS=[]
+LAKE_CENTERLINES=[]
 river_meta=[]
+lake_centerline_meta=[]
 for sr in shapefile.Reader(str(ROOT/'assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines')).iterShapeRecords():
-    if sr.record.as_dict().get('name')=='Yalu':
-        starts=list(sr.shape.parts)+[len(sr.shape.points)]
-        for i in range(len(starts)-1): RIVERS.append(sr.shape.points[starts[i]:starts[i+1]])
-        river_meta.append({'name':'Yalu','points':len(sr.shape.points),'bbox':list(sr.shape.bbox)})
+    record=sr.record.as_dict()
+    if record.get('name')!='Yalu':
+        continue
+    feature=record.get('featurecla')
+    target=RIVERS if feature=='River' else LAKE_CENTERLINES if feature=='Lake Centerline' else None
+    if target is None:
+        continue
+    starts=list(sr.shape.parts)+[len(sr.shape.points)]
+    part_counts=[]
+    for i in range(len(starts)-1):
+        pts=list(sr.shape.points[starts[i]:starts[i+1]])
+        if len(pts)>1:
+            target.append(pts)
+            part_counts.append(len(pts))
+    meta={'name':'Yalu','featurecla':feature,'points':len(sr.shape.points),'part_points':part_counts,'bbox':list(sr.shape.bbox)}
+    (river_meta if feature=='River' else lake_centerline_meta).append(meta)
+
+def stitch_paths(paths,tolerance=1e-6):
+    """Join connected River/Lake Centerline parts without inventing geometry."""
+    segments=[list(p) for p in paths if len(p)>1]
+    if len(segments)!=len(paths) or not segments:
+        raise ValueError('Yalu path contains an empty or invalid segment')
+    starts=[]
+    for i,segment in enumerate(segments):
+        starts.append((segment[0][1],segment[0][0],i,False))
+        starts.append((segment[-1][1],segment[-1][0],i,True))
+    _,_,first,reverse=min(starts)
+    chain=list(reversed(segments[first])) if reverse else list(segments[first])
+    remaining=[segment for i,segment in enumerate(segments) if i!=first]
+    while remaining:
+        tail=chain[-1]
+        matches=[]
+        for i,segment in enumerate(remaining):
+            d0=math.hypot(segment[0][0]-tail[0],segment[0][1]-tail[1])
+            d1=math.hypot(segment[-1][0]-tail[0],segment[-1][1]-tail[1])
+            if d0<=tolerance:
+                matches.append((i,segment))
+            elif d1<=tolerance:
+                matches.append((i,list(reversed(segment))))
+        if len(matches)!=1:
+            raise ValueError(f'Yalu segments are not a single unambiguous chain at {tail}: {len(matches)} joins')
+        i,segment=matches[0]
+        chain.extend(segment[1:])
+        remaining.pop(i)
+    expected=sum(len(segment) for segment in segments)-len(segments)+1
+    if len(chain)!=expected:
+        raise ValueError(f'Yalu stitched vertex count mismatch: {len(chain)} != {expected}')
+    return chain
 
 def land(origin,fill,stroke,width=1):
     d=' '.join(path(p,origin,True) for p in LAND)
     return f'<path d="{d}" fill="{fill}" fill-rule="evenodd" stroke="{stroke}" stroke-width="{width}" stroke-linejoin="round"/>'
 
 def river(origin,color,width):
+    """Natural Earth featurecla=River only; solid stroke, eligible for labels."""
     return ''.join(f'<path d="{path(p,origin)}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round"/>' for p in RIVERS)
+
+def lake_centerline(origin,color,width):
+    """Natural Earth featurecla=Lake Centerline; dashed and never used as a river label anchor."""
+    return ''.join(f'<path d="{path(p,origin)}" fill="none" stroke="{color}" stroke-width="{width}" stroke-dasharray="7 6" opacity=".88" stroke-linecap="round" stroke-linejoin="round"/>' for p in LAKE_CENTERLINES)
 
 def parallel(lat,origin,color,width=1,dash=''):
     points=[(100+i*.1,lat) for i in range(551)]
