@@ -1,0 +1,164 @@
+# 第一次战役来源登记 V0.1
+
+状态说明：
+- “已查阅”表示已直接查看可访问的页面、PDF正文或明确摘录；
+- “页面摘录”表示搜索结果展示了来源正文的关键段落，但当前工具无法完整打开网页；
+- “书目核对”只确认书目和研究范围，不代表已读完整著作；
+- “待获取”表示后续研究需要取得原书、档案或完整文件。
+
+## A. 中国官方战史与资料
+
+### A1. 中国军网 / 抗美援朝纪念馆：《第一阶段以运动战为主要作战形式》
+链接：https://www.81.cn/2020zt/2020-10/15/content_9919252.htm  
+状态：页面摘录。  
+用途：中方第一次战役的概括性时间范围；首次交战、东西线结束日期和官方战役总结。  
+重要口径：西线11月5日结束、东线11月7日结束；不与美军官方阶段划分混同。
+
+### A2. 中国国防部：《抗美援朝第一仗》
+链接：https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4923276.html  
+状态：页面摘录。  
+用途：两水洞首战的中方官方叙述；确认中方资料如何界定“志愿军赴朝后的首战”。  
+限制：不能单独据此推断美军如何定义第一次直接交战。
+
+### A3. 中国军网：《云山之战：中美王牌军首次对决》
+链接：https://www.81.cn/2020zt/2020-10/10/content_9916082.htm  
+状态：页面摘录。  
+用途：云山战斗的中方叙事、战斗性质与时间范围。
+
+### A4. 中国军网：《打赢了一场“世界战争史上少有的遭遇战”》
+链接：https://www.81.cn/js_208592/jdt_208593/10057348.html  
+状态：页面摘录。  
+用途：第一次战役的中方战役总结、东西线关系、战役局限。  
+限制：战果统计与评价应作为中方来源口径，不直接当作无争议国际统计。
+
+### A5. 中国军网：《抗美援朝保家卫国》第四集：首战告捷
+链接：https://www.81.cn/2022zt/2020-10/16/content_10205045.htm  
+状态：页面摘录。  
+用途：中方战役结束口径和战场环境叙述。
+
+### A6. 中国军网：黄草岭阻击战专题资料
+链接：https://www.81.cn/js_208592/16467589.html  
+状态：页面摘录。  
+用途：东线黄草岭及第42军相关资料；需要继续核对原始战史与地图。
+
+### A7. 中华人民共和国退役军人事务部：《中国人民解放军历史资料丛书〈抗美援朝战争·文献〉印发部队》
+链接：https://www.mva.gov.cn/sy/xx/gfxx/202010/t20201019_42671.html  
+状态：书目与资料集信息已核对；原始文献尚待获取。  
+用途：指示、命令、战役战斗文书、作战要报和总结等原始材料的重要入口。该资料集据官方介绍收录931篇、190余万字。
+
+### A8. 国家发展和改革委员会：《抗美援朝精神》
+链接：https://www.ndrc.gov.cn/fggz/fgjh/djzc/202105/t20210514_1279881.html  
+状态：页面摘录。  
+用途：两水洞首战与纪念日的公共官方表述；不作为唯一战史来源。
+
+## B. 美国官方战史与档案
+
+### B1. U.S. Army Center of Military History: Korean War Campaigns
+链接：https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Korean-War/  
+状态：页面摘录。  
+用途：美军官方阶段划分。UN Offensive：1950-09-16至1950-11-02；CCF Intervention：1950-11-03至1951-01-24。
+
+### B2. U.S. Army Center of Military History: The Korean War, Phase 2
+链接：https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/K%20Pdf/KW-P2.pdf  
+状态：已查阅PDF。  
+用途：联合国军攻势阶段、中国军队首次出现与美国指挥层认知变化。  
+注意：该资料按美军战役阶段组织，不是中方第一次战役的同义时间表。
+
+### B3. U.S. Army Center of Military History: The Korean War, Phase 3 — The Chinese Intervention
+链接：https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/K%20Pdf/KW-P3.pdf  
+状态：页面摘录。  
+用途：美军官方CCF Intervention阶段的起止和战场概述。
+
+### B4. Roy E. Appleman, South to the Naktong, North to the Yalu
+链接：https://history.army.mil/portals/143/Images/Publications/catalog/20-2.pdf  
+出版信息：U.S. Army Center of Military History；原书初版1961，后续官方重印。  
+状态：已查阅PDF目录及有关章节摘录。  
+用途：美国陆军对温井、云山/Unsan、中国军队第一次阶段性攻势和指挥层判断的详细战史。  
+重点章节包括：The Chinese Intervene in the West（25 Oct–1 Nov 1950）；The Unsan Engagement（1–2 Nov 1950）；The Chongch'on Bridgehead（3–6 Nov 1950）；The Chinese Appraise Their First Phase Korean Action。  
+限制：作者在前言中明确说明，早期战斗记录不完整，部分叙述依赖战后采访和地形考察；使用时应与其他国家资料互校。
+
+### B5. U.S. National Archives：William Stueck, Cold War International History Conference paper
+链接：https://www.archives.gov/research/foreign-policy/cold-war/conference/stueck.html  
+状态：页面摘录。  
+用途：把中国介入、美国战略目标变化和国际关系置于冷战国际史框架中。
+
+### B6. U.S. Navy History and Heritage Command: H-Gram 056
+链接：https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-056.html  
+状态：页面摘录。  
+用途：从海军史视角观察1950年秋联合国军北进、对“圣诞节前回家”的预期及中国介入。
+
+## C. 韩国官方资料
+
+### C1. Republic of Korea Army: 1950–1960, The Korean War and Refining the Army
+链接：https://m.army.mil.kr/english/370/subview.do  
+状态：页面摘录。  
+用途：韩国陆军官方历史概述。当前内容尚不足以确认第一次战役各战斗的详细时间与单位，后续需寻找韩国战史编纂机构的专题史料。
+
+### C2. Republic of Korea Ministry of National Defense: 1950–1953 U.S. Participation in the Korean War and the Establishment of the ROK-U.S. Alliance
+链接：https://www.mnd.go.kr/user/mnd/upload/pblictn/PBLICTNEBOOK_202307280155091550.pdf  
+状态：页面摘录。  
+用途：韩国国防部出版物中的战争时间线和官方叙事；尚未提供第一次战役的充分细节。
+
+### C3. Defense POW/MIA Accounting Agency: Battle of Unsan
+链接：https://dpaa-mil.sites.crmforce.mil/dpaaFamWebInBattleOfUnsan  
+状态：页面摘录。  
+用途：从美军失踪人员与战斗记忆角度补充Unsan战斗资料；伤亡数字和战术细节不直接用于本片旁白。
+
+## D. 学术研究与书目
+
+### D1. Chen Jian, China's Road to the Korean War: The Making of the Sino-American Confrontation
+Columbia University Press, 1994/1996版本。  
+书目与内容范围：https://cup.columbia.edu/book/chinas-road-to-the-korean-war/9780231100250/  
+状态：书目核对，未通读全书。  
+用途：研究中国出兵决策、中美对抗形成及中国领导层的战略判断。作者使用后来公开的中国文件、学者访谈和决策参与者访谈。
+
+### D2. 沈志华：《冷战在亚洲：朝鲜战争与中国出兵朝鲜》
+九州出版社，2013。  
+书目：https://opac.uibe.edu.cn/opac/book/bbb6115fc5eaa05fff846f800e12cacc  
+状态：书目核对，未通读全书。  
+用途：比较中国、苏联档案和中苏同盟关系，研究中国出兵决策的多重动因。
+
+### D3. 沈志华：第一讲《立国之战——抗美援朝战争与中国决策》
+清华大学国际与地区研究院，2020。  
+链接：https://iias.tsinghua.edu.cn/info/1252/2550.htm  
+状态：讲座摘要已查阅。  
+用途：了解基于回忆录、口述史和文件材料的中国出兵动机解释；作为学术观点，不直接等同于已证实的唯一决策动机。
+
+### D4. William Stueck, The Korean War: An International History
+Princeton University Press, 1995。  
+书目记录：https://www.awm.gov.au/collection/LIB20999  
+状态：书目核对，未通读全书。  
+用途：多国档案与联合国档案视角，研究战争外交、联盟政治与中国介入的国际背景。
+
+### D5. Allen S. Whiting, China Crosses the Yalu: The Decision to Enter the Korean War
+RAND / Macmillan, 1960；后有Stanford University Press重印。  
+书目记录：https://www.awm.gov.au/collection/LIB20146  
+状态：书目核对，未通读全书。  
+用途：早期中国介入决策研究。应与陈兼、沈志华等使用后续解密档案的研究比较，不单独作为定论。
+
+## E. 地理名称与地图数据
+
+### E1. Natural Earth: River taper / Lake Centerline feature class说明
+链接：https://www.naturalearthdata.com/forums/topic/river-tapers-via-stroke-weight-attribute/  
+状态：已查阅。  
+用途：Natural Earth说明Lake Centerline是穿过湖泊的线段，河流名称标签应只标在River特征上。用于支持本项目将River绘为实线、Lake Centerline绘为虚线且不单独标河名的制图决策。
+
+### E2. Ministry of Foreign Affairs of the Republic of Korea: East Sea naming position
+链接：https://www.mofa.go.kr/eng/wpge/m_5435/contents.do  
+状态：页面摘录。  
+用途：记录韩国政府对“East Sea”或双重命名的主张。
+
+### E3. Ministry of Foreign Affairs of Japan: International Hydrographic Organization / Sea of Japan
+链接：https://www.mofa.go.jp/policy/maritime/japan/iho.html  
+状态：已查阅。  
+用途：记录日本政府对IHO S-23与单独使用“Sea of Japan”的官方立场。该网页是日本政府立场说明，不作为争议已解决的中立裁决。
+
+---
+
+## 使用规则
+
+- 每条旁白事实都必须能回到具体来源；对争议性事实至少使用两个来源体系交叉核验。
+- 官方纪念文章、官方战史、原始档案和学术研究应区分，不把它们混成同一证据等级。
+- 战果数字必须注明统计口径、时间范围和来源，不用一个数字概括不同阶段。
+- 地图中的战场位置必须来自可追溯的历史地图或战史资料，不能用现代Natural Earth底图推演。
+- 任何尚未解决的日期、地点、单位、战果差异，进入脚本前必须标为待核实或删除。
