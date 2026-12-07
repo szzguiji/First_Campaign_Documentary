@@ -20,6 +20,8 @@ Natural Earth Rivers + Lake Centerlines 5.0.0 中，name=Yalu 的原始几何为
 
 三个线段通过来源端点连接。去除两处重复连接点后，拼接路径应为 306 个顶点。短线段不是应被删除的错误数据；Natural Earth 自己的说明也明确区分 River 与 Lake Centerline，湖泊中心线不应作为河流名称标签锚点。
 
+原始几何审计结果见 creative/style-frames/round-02/MAP_DATA_AUDIT.md。该文件记录了原始featurecla、点数、共享端点和306点拼接结果。
+
 ## 3. 已提交的源代码修改
 
 以下文件已由 ChatGPT 写入 GitHub main：
