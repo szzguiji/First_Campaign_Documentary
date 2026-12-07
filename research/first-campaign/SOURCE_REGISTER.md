@@ -104,6 +104,34 @@
 状态：页面摘录。  
 用途：从美军失踪人员与战斗记忆角度补充Unsan战斗资料；伤亡数字和战术细节不直接用于本片旁白。
 
+### C3. Republic of Korea National Archives: 6·25전쟁의 진행 과정 — 중공군 개입과 유엔군 재반격
+链接：https://theme.archives.go.kr/next/625/process/china-intervention.do  
+状态：已查阅页面正文。  
+用途：韩国国家记录院对中国军队介入阶段的官方概述；页面将“第一次攻势”标为1950年10月25日至11月7日，并记载1950年10月19日为其叙述中的中国军队入朝日期。可用于与中方时间范围及美军官方阶段划分比较。  
+限制：页面含有单方战争叙述与战场行动概括，旁白只采用可交叉核验的宏观日期和背景，不照搬其全部评价。
+
+### C4. Republic of Korea National Archives: 1950 ROK 6th Division Operations Map
+来源页面：https://theme.archives.go.kr/next/625/process/china-intervention.do  
+状态：页面中已确认存在1950年国防部所制“第6师作战经过要图”记录，原件尚待调阅。  
+用途：作为韩国方面的同期地图档案入口。仅用于核对宏观地名、战区范围和资料出处；不得把未经核验的地图细节直接转成动画中的战术路线。
+
+### C5. Kim Sang-gyu, “A Study of Errors in the Korean and Chinese Accounts of the Korean War: Focusing on the First Engagement ... on October 25, 1950”
+KCI论文记录：https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003277965  
+期刊：军史研究，第160号，2025年，29–49页；韩国陆军军事研究所出版。  
+状态：摘要已查阅，全文待获取。  
+用途：研究韩国与中国出版战史对1950年10月25日首次交战的记载差异，尤其是部队归属与开战时间的史料校勘。  
+限制：本项目只记录“存在相互引用与记载差异”这一研究结论，不在旁白或动画中复述具体交战时刻。
+
+### C6. Republic of Korea Ministry of National Defense, Institute for Military History: Digital Military History Archive — Daily Korean Summary, November 1950
+链接：https://archives.imhc.mil.kr/search/detail?archvSeq=1000022104  
+状态：档案目录元数据已核对；原件访问受限，尚未取得全文。  
+用途：目录显示其收录1950年11月的CIA Daily Korean Summary，属于同时期情报摘要，可用于研究当时美方对战局的认知。不能把情报摘要中的判断直接当作已证实事实。
+
+### C7. Republic of Korea Ministry of National Defense, Institute for Military History: 毛澤東과 6·25전쟁
+链接：https://archives.imhc.mil.kr/collection/imhc/detail?cltnSeq=259  
+状态：书目与内容简介已核对，全文待获取。  
+用途：韩国军史研究机构关于中国介入决策、中苏关系与中国领导层战略判断的研究。作为第三方学术/官方军史视角补充，不取代中方和美方原始材料。
+
 ## D. 学术研究与书目
 
 ### D1. Chen Jian, China's Road to the Korean War: The Making of the Sino-American Confrontation
