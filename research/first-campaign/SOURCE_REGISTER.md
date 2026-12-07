@@ -1,4 +1,4 @@
-# 第一次战役来源登记 V0.1
+# 第一次战役来源登记 V0.2
 
 状态说明：
 - “已查阅”表示已直接查看可访问的页面、PDF正文或明确摘录；
@@ -132,12 +132,12 @@
 用途：作为韩国方面的同期地图档案，供核对宏观地理、地名与韩国军方当时的战场表达。  
 限制：这是作战经过图，含有行动线和位置标注。纪录片不复现其具体战术路线、部署或行动序列；只在与中、美资料交叉核对后使用宏观地名和战区关系。原图再利用与成片展示许可尚未核实，目前仅作内部研究。
 
-### C5. Kim Sang-gyu, “A Study of Errors in the Korean and Chinese Accounts of the Korean War: Focusing on the First Engagement ... on October 25, 1950”
+### C5. Kim Sang-gyu, “A Study of Errors in the Korean and Chinese Accounts of the Korean War: Focusing on the First Engagement Time Between the ROK 1st Division and the Chinese People's Volunteer Army 120th Division on October 25, 1950”
 KCI论文记录：https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003277965  
-期刊：军史研究，第160号，2025年，29–49页；韩国陆军军事研究所出版。  
-状态：摘要已查阅，全文待获取。  
-用途：研究韩国与中国出版战史对1950年10月25日首次交战的记载差异，尤其是部队归属与开战时间的史料校勘。  
-限制：本项目只记录“存在相互引用与记载差异”这一研究结论，不在旁白或动画中复述具体交战时刻。
+期刊：军史研究，第160号，2025年12月，29–49页；韩国陆军军事研究所出版。  
+状态：KCI中英文摘要已直接查阅，全文尚未取得；韩国历史研究资料库另有书目记录：https://db.history.go.kr/id/hb_212_02_000713。  
+用途：研究韩国第1师与志愿军第40军第120师之间特定早期交战的史料记载差异。摘要称部分韩中出版史料对部队归属与交战开始的记载存在误差，并提出韩国第1师第12团是该师中最先与该志愿军部队交战的单位。  
+限制：论文范围是特定部队配对，不能据此直接回答所有战线的全战区“第一次接触”；摘要结论在全文、脚注与原始史料复核前不得作为旁白定论。
 
 ### C6. Republic of Korea Ministry of National Defense, Institute for Military History: Digital Military History Archive — Daily Korean Summary, November 1950
 链接：https://archives.imhc.mil.kr/search/detail?archvSeq=1000022104  
@@ -220,3 +220,52 @@ Cold War International History Project Bulletin, Issues 8–9, Winter 1996/1997,
 - 战果数字必须注明统计口径、时间范围和来源，不用一个数字概括不同阶段。
 - 地图中的战场位置必须来自可追溯的历史地图或战史资料，不能用现代Natural Earth底图推演。
 - 任何尚未解决的日期、地点、单位、战果差异，进入脚本前必须标为待核实或删除。
+
+## F. 2026-12-07新增核验与来源补充
+
+### F1. Republic of Korea National Archives: Chinese Intervention and UN Counteroffensive
+链接：https://theme.archives.go.kr/next/625/process/china-intervention.do  
+状态：已直接查阅正文。  
+用途：韩国国家记录院将更大阶段标为1950-10-19至1951-07-09，并在该页面把第一次攻势标为1950-10-25至1950-11-07；页面同时把10月19日作为中国军队入朝的叙述日期。  
+限制：这是韩国国家记录院的官方历史叙述，不等于韩国军史对所有具体战斗、单位和日期已有一致结论；不照搬页面中的全部评价。
+
+### F2. Republic of Korea National Archives: Changes in the Front Line
+链接：https://theme.archives.go.kr/next/625/process/frontline.do  
+状态：已直接查阅正文。  
+用途：页面另以更宽的阶段划分描述联合国军北进期与中国军队介入期，说明同一机构的不同专题页面也会采用不同层级的分期。  
+限制：使用时必须注明这是宏观战线变化分类，不与“第一次攻势”窗口混为一谈。
+
+### F3. U.S. Army Center of Military History: Korean War Campaigns
+链接：https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Korean-War/  
+状态：已查阅搜索结果中的官方页面正文。  
+用途：确认UN Offensive为1950-09-16至1950-11-02，CCF Intervention为1950-11-03至1951-01-24。
+
+### F4. U.S. Army Center of Military History: The Korean War, Phase 3
+链接：https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/K%20Pdf/KW-P3.pdf  
+状态：已直接查阅PDF正文。  
+用途：Phase 3宣传册称10月25日捕获中国军人标志着冲突性质发生变化，同时把该阶段正式标题日期列为1950-11-03至1951-01-24。该材料适合解释“战场早期接触”与“官方战役阶段起点”并非同一命题。
+
+### F5. FRUS 1950, Korea, Vol. VII: Lovett to Truman, 7 October 1950
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d644  
+状态：已直接查阅正文。  
+用途：洛维特向杜鲁门提交有关中国可能军事介入的指令草案；信中转述参谋长联席会议认为中国介入具有可能性，并建议向麦克阿瑟提供应急指示。文件脚注记载杜鲁门于10月8日批准。
+
+### F6. FRUS 1950, Korea, Vol. VII: JCS to MacArthur, 9 October 1950
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d648  
+状态：已直接查阅正文。  
+用途：参谋长联席会议向麦克阿瑟发出补充指示，涉及中国主要部队介入后的应对及对中国境内目标采取军事行动的授权边界。证明美国高层已经制定应急预案，不证明其判断中国一定参战。
+
+### F7. FRUS 1950, Korea, Vol. VII: Editorial Note on MacArthur's Orders, 24 October 1950
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d706  
+状态：已直接查阅正文。  
+用途：确认麦克阿瑟10月24日解除联合国军在朝鲜北部行动限制，以及参谋长联席会议对该命令是否符合此前指令提出的疑问。
+
+### F8. Korean History Research Bulletin: Bibliographic record of Kim Sang-gyu article
+链接：https://db.history.go.kr/id/hb_212_02_000713  
+状态：已直接查阅书目记录。  
+用途：确认论文题名、作者、刊物《军史研究》第160号、2025年12月、29–49页及目录结构。该记录不代替论文全文。
+
+### F9. U.S. National Archives: William Stueck, “The Korean War As History”
+链接：https://www.archives.gov/research/foreign-policy/cold-war/conference/stueck.html  
+状态：已直接查阅相关段落。  
+用途：提醒研究者，即使新档案不断开放，史料仍可能不完整；档案的选择性公开、研究者既有解释框架和不同资料的形成背景都会影响历史重建。
