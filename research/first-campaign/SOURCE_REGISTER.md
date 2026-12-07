@@ -128,8 +128,9 @@
 
 ### C4. Republic of Korea National Archives: 1950 ROK 6th Division Operations Map
 来源页面：https://theme.archives.go.kr/next/625/process/china-intervention.do  
-状态：页面中已确认存在1950年国防部所制“第6师作战经过要图”记录，原件尚待调阅。  
-用途：作为韩国方面的同期地图档案入口。仅用于核对宏观地名、战区范围和资料出处；不得把未经核验的地图细节直接转成动画中的战术路线。
+状态：已打开原始扫描图像；页面元数据标注为韩国国防部1950年制作的“제6사단 작전 경과요도”（第6师作战经过图）。  
+用途：作为韩国方面的同期地图档案，供核对宏观地理、地名与韩国军方当时的战场表达。  
+限制：这是作战经过图，含有行动线和位置标注。纪录片不复现其具体战术路线、部署或行动序列；只在与中、美资料交叉核对后使用宏观地名和战区关系。
 
 ### C5. Kim Sang-gyu, “A Study of Errors in the Korean and Chinese Accounts of the Korean War: Focusing on the First Engagement ... on October 25, 1950”
 KCI论文记录：https://www.kci.go.kr/kciportal/mobile/ci/sereArticleSearch/ciSereArtiView.kci?sereArticleSearchBean.artiId=ART003277965  
