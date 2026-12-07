@@ -93,6 +93,7 @@ ChatGPT 已更新 GitHub main 分支中的：
 - research/first-campaign/NARRATIVE_STRUCTURE_V0.1.md
 - research/first-campaign/FACT_CHECK_MATRIX_V0.1.md
 - research/first-campaign/DECISION_PROCESS_NOTE_V0.1.md
+- research/first-campaign/KOREAN_ARCHIVAL_MAP_NOTE_V0.1.md
 
 当前研究重点：
 1. 中方“第一次战役”与美军官方阶段划分不同，必须并列说明；
@@ -116,7 +117,7 @@ ChatGPT 已更新 GitHub main 分支中的：
 | 动态概念重新渲染 | 待执行 | TASK_MAP_001.md |
 | 地图独立验收 | 待执行 | 需提交 MAP_AUDIT_REPORT.md |
 | 第一次战役史料研究 | 初步完成 | 研究简报与来源登记V0.1已建立 |
-| 韩国官方史料与原始档案 | 已找到首批来源，继续补充 | 韩国国家记录院第一次攻势页面、1950年第6师作战图目录、2025年中韩首次交战记载差异论文；原始档案仍待获取 |
+| 韩国官方史料与原始档案 | 已找到首批来源，继续补充 | 韩国国家记录院第一次攻势页面、1950年第6师作战图原始扫描、2025年中韩首次交战记载差异论文；其他原始档案仍待获取 |
 | 事实核验与正式时间线 | 进行中 | 日期与战役分期差异尚未解决 |
 | 正式旁白稿 | 未开始 | 先通过史料与叙事结构审查 |
 | 配音与配乐 | 未开始 | 不提前制作正式音轨 |
