@@ -7,14 +7,23 @@ M=OUT/'motion';M.mkdir(exist_ok=True)
 OCEAN='#203b42';LAND='#dce0d2';BLUE='#396c7c';o=(1080,570)
 
 def points(geo):return [list(c.project(x,y,o)) for x,y in geo]
-river_geo=max(c.RIVERS,key=len)
+river_geo=c.stitch_paths(c.RIVERS+c.LAKE_CENTERLINES)
 if river_geo[0][0]>river_geo[-1][0]:river_geo=list(reversed(river_geo))
-river=points(river_geo);parallel=points([(115+i*.1,38) for i in range(241)])
-data={'river':river,'parallel':parallel,'river_anchor':list(c.project(126.15,41.05,o)),'city_pyongyang':list(c.project(125.75,39,o)),'city_seoul':list(c.project(126.9667,37.5667,o)),'camera_center':list(c.project(126.1,40.8,o)),'projection':c.PROJ,'fps':30,'frames':240}
+river=points(river_geo);river_parts=[points(p) for p in c.RIVERS];lake_centerlines=[points(p) for p in c.LAKE_CENTERLINES]
+parallel=points([(115+i*.1,38) for i in range(241)])
+data={'river':river,'river_parts':river_parts,'lake_centerlines':lake_centerlines,'parallel':parallel,'river_anchor':list(c.project(126.15,41.05,o)),'city_pyongyang':list(c.project(125.75,39,o)),'city_seoul':list(c.project(126.9667,37.5667,o)),'camera_center':list(c.project(126.1,40.8,o)),'projection':c.PROJ,'hydrography':{'river_feature_parts':[len(p) for p in c.RIVERS],'lake_centerline_feature_parts':[len(p) for p in c.LAKE_CENTERLINES],'stitched_path_vertices':len(river_geo)},'fps':30,'frames':240}
 (M/'geometry.js').write_text('window.GEOMETRY='+json.dumps(data,separators=(',',':'))+';',encoding='utf-8')
 
 def path_tag(id,d='',color=RED,width=5,dash=''):
     return f'<path id="{id}" d="{d}" fill="none" stroke="{color}" stroke-width="{width}" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="{dash}" vector-effect="non-scaling-stroke"/>'
+
+def yalu_lines(prefix,width):
+    s=''.join(path_tag(f'{prefix}-river-{i}',c.path(p,o),BLUE,width) for i,p in enumerate(c.RIVERS))
+    for i,p in enumerate(c.LAKE_CENTERLINES):
+        d=c.path(p,o)
+        s+=path_tag(f'{prefix}-lake-halo-{i}',d,LAND,width*1.65)
+        s+=path_tag(f'{prefix}-lake-centerline-{i}',d,BLUE,width*.72,'7 6')
+    return s
 
 def mapbody():
     return rect(-3000,-3000,8000,8000,OCEAN)+c.land(o,LAND,'#bcc6b8',1)+group('map-grid',c.grid(o,'#899f96'),'opacity=".35"')
@@ -27,7 +36,7 @@ b=rect(0,0,1920,1080,PAPER)
 b+=txt(98,91,'01  /  线的译法',27,INK,spacing=3)+title('main-title','一条线，不止一种意义')
 b+=group('map-window',group('map-transform',mapbody()),'clip-path="url(#map-window-clip)"')
 b+=group('map-city-labels',c.place(o,125.75,39,'平壤',20,5,INK,LAND)+c.place(o,126.9667,37.5667,'汉城',20,30,INK,LAND))
-b+=path_tag('hero-line')+path_tag('line-memory',color='#c9c8ba',width=3)
+b+=path_tag('hero-line')+path_tag('hero-lake-halo-0',c.path(c.LAKE_CENTERLINES[0],o),LAND,8)+path_tag('hero-lake-centerline-0',c.path(c.LAKE_CENTERLINES[0],o),BLUE,3.2,'7 6')+path_tag('line-memory',color='#c9c8ba',width=3)
 b+=group('label-38',txt(98,410,'三八线',56,RED,'serif')+txt(102,470,'北纬38°',31,INK)+txt(102,523,'历史分界参考',28,INK)+txt(102,566,'非现代军事分界线',26,INK))
 b+=group('label-river',txt(98,410,'鸭绿江',56,BLUE,'serif')+txt(102,476,'自然水系',31,INK)+txt(102,529,'在地图上，线指向地点。',26,INK))
 b+=group('label-time',txt(98,410,'时间轴',56,RED,'serif')+txt(102,476,'抽象概念',31,INK)+txt(102,529,'在叙事中，线指向转折。',26,INK))
@@ -42,7 +51,7 @@ save('motion/MC01','线的译法 · 8秒动态概念',b,'<clipPath id="map-windo
 b=rect(0,0,1920,1080,OCEAN)
 b+=txt(98,91,'02  /  折页里的半岛',27,'#dce4d8',spacing=3)
 b+=title('aperture-title','一条线，打开一片地理','#f2efe5')
-b+=group('reveal-map',group('map-camera',mapbody()+path_tag('map-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.8,'14 10')+path_tag('map-river',c.path(river_geo,o),BLUE,4.8)),'clip-path="url(#map-aperture)"')
+b+=group('reveal-map',group('map-camera',mapbody()+yalu_lines('map',4.8)+path_tag('map-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.8,'14 10')),'clip-path="url(#map-aperture)"')
 b+=group('river-caption',txt(0,0,'鸭绿江',38,BLUE,'bold',extra=f'paint-order="stroke" stroke="{LAND}" stroke-width="8"'))
 b+=group('parallel-caption',txt(1300,609,'三八线 / 历史分界参考',31,'#e1ab8e'))
 b+=path_tag('aperture-line',color='#e2ded0',width=3)
@@ -61,7 +70,7 @@ b+=group('year-scene','<use id="year-up" href="#year" clip-path="url(#year-top)"
 b+=group('end-question',txt(1555,450,'终点？',51,RED,'serif')+txt(1558,503,'概念假设',25,'#697064'))
 b+='<circle id="full-stop" cx="1480" cy="426" r="7" fill="#ab4c38"/>'
 b+=group('opening-title',txt(104,809,'战争并未结束',92,INK,'bold')+txt(108,872,'不是句号，是新的历史语境。',30,'#6c7366'))
-b+=group('context-map',group('context-camera',mapbody()+path_tag('context-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.7,'14 10')+path_tag('context-river',c.path(river_geo,o),BLUE,5)),'clip-path="url(#map-area)"')
+b+=group('context-map',group('context-camera',mapbody()+path_tag('context-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.7,'14 10')+path_tag('context-river',c.path(river_geo,o),BLUE,5)+path_tag('context-lake-halo',c.path(c.LAKE_CENTERLINES[0],o),LAND,8)+path_tag('context-lake-centerline',c.path(c.LAKE_CENTERLINES[0],o),BLUE,3.2,'7 6')),'clip-path="url(#map-area)"')
 b+=path_tag('time-line',width=6)
 b+=group('context-header',txt(102,181,'同一条线，进入不同的历史语境',54,INK,'bold'))
 b+=group('context-label-38',txt(98,316,'三八线',43,RED,'serif')+txt(101,367,'历史分界参考',27,INK))
@@ -76,5 +85,5 @@ for id in ['MC01','MC02','MC03']:
     svg=(M/f'{id}.svg').read_text(encoding='utf-8')
     page='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>'+id+' · 动态概念源</title><style>html,body{margin:0;width:100%;height:100%;overflow:hidden;background:#16201f}svg{display:block;width:100vw;height:100vh}path{vector-effect:non-scaling-stroke}</style></head><body>'+svg+'<script>window.CONCEPT="'+id+'";</script><script src="geometry.js"></script><script src="motion.js"></script></body></html>'
     (M/f'{id}.html').write_text(page,encoding='utf-8')
-(M/'spec.json').write_text(json.dumps({'fps':30,'frames':240,'duration_seconds':8,'resolution':[1920,1080],'concepts':{'MC01':'线的译法','MC02':'折页里的半岛','MC03':'未抵达的句号'},'mapping':'All true geographic geometry uses the unchanged shared Lambert projection. Morphing states are explicitly abstract and shown without a map.'},ensure_ascii=False,indent=2),encoding='utf-8')
+(M/'spec.json').write_text(json.dumps({'fps':30,'frames':240,'duration_seconds':8,'resolution':[1920,1080],'concepts':{'MC01':'线的译法','MC02':'折页里的半岛','MC03':'未抵达的句号'},'hydrography':data['hydrography'],'mapping':'All true geographic geometry uses the unchanged shared Lambert projection. River segments are solid; the Natural Earth Lake Centerline segment is dashed. The continuous path used for abstract transitions is stitched only at shared source endpoints. Morphing states are explicitly abstract and shown without a map.'},ensure_ascii=False,indent=2),encoding='utf-8')
 print('Motion source SVG/HTML and verified geometry built.')
