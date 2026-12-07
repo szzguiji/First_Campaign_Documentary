@@ -86,13 +86,18 @@ ChatGPT 已更新 GitHub main 分支中的：
 
 ## 5. 第一次战役历史研究
 
-已建立：
-- research/first-campaign/RESEARCH_BRIEF_V0.1.md
-- research/first-campaign/SOURCE_REGISTER.md
-- research/first-campaign/CHRONOLOGY_DRAFT.md
-- research/first-campaign/NARRATIVE_STRUCTURE_V0.1.md
-- research/first-campaign/FACT_CHECK_MATRIX_V0.1.md
-- research/first-campaign/DECISION_PROCESS_NOTE_V0.1.md
+已建立并保留版本：
+- research/first-campaign/RESEARCH_BRIEF_V0.1.md（首轮基线）
+- research/first-campaign/RESEARCH_BRIEF_V0.2.md（最新研究简报）
+- research/first-campaign/SOURCE_REGISTER.md（已更新至V0.2）
+- research/first-campaign/CHRONOLOGY_DRAFT.md（首轮基线）
+- research/first-campaign/CHRONOLOGY_DRAFT_V0.2.md
+- research/first-campaign/NARRATIVE_STRUCTURE_V0.1.md（暂定叙事结构）
+- research/first-campaign/FACT_CHECK_MATRIX_V0.1.md（首轮基线）
+- research/first-campaign/FACT_CHECK_MATRIX_V0.2.md
+- research/first-campaign/DECISION_PROCESS_NOTE_V0.1.md（首轮基线）
+- research/first-campaign/DECISION_PROCESS_NOTE_V0.2.md
+- research/first-campaign/FIRST_CONTACT_DISPUTE_NOTE_V0.1.md
 - research/first-campaign/KOREAN_ARCHIVAL_MAP_NOTE_V0.1.md
 
 当前研究重点：
@@ -102,7 +107,7 @@ ChatGPT 已更新 GitHub main 分支中的：
 4. 两水洞、温井、云山/Unsan、黄草岭等事件的范围和日期需要对照；
 5. 战果统计必须统一时间范围、统计类别和来源；
 6. 已将美国预警证据链扩展为“外交警告—政策应急预案—CIA情报评估—战区指挥命令”，并记录毛泽东10月2日电报的中、俄档案版本争议；
-6. 继续补足韩国官方史料、原始档案和学术研究。
+7. 继续补足韩国官方史料、原始档案和学术研究。
 
 当前研究文件是初步基线，不是正式历史脚本。2025年韩国军史论文目前只读到KCI中英文摘要和书目记录，全文待获取；韩国国防部军史档案中的CIA Daily Korean Summary目前只有目录元数据，原件未取得。未完整阅读的学术著作仍标明“书目核对”。
 
@@ -117,9 +122,9 @@ ChatGPT 已更新 GitHub main 分支中的：
 | 静态地图重新渲染 | 待执行 | TASK_MAP_001.md |
 | 动态概念重新渲染 | 待执行 | TASK_MAP_001.md |
 | 地图独立验收 | 待执行 | 需提交 MAP_AUDIT_REPORT.md |
-| 第一次战役史料研究 | 初步完成 | 研究简报与来源登记V0.1已建立 |
-| 韩国官方史料与原始档案 | 已找到首批来源，继续补充 | 韩国国家记录院第一次攻势页面、1950年第6师作战图原始扫描、2025年中韩首次交战记载差异论文；其他原始档案仍待获取 |
-| 事实核验与正式时间线 | 进行中 | 日期与战役分期差异尚未解决 |
+| 第一次战役史料研究 | V0.2阶段性更新 | 新增跨国时间线、事实矩阵、决策证据链和首次交战专题笔记；仍非正式史实定稿 |
+| 韩国官方史料与原始档案 | 已找到首批来源，继续补充 | 韩国国家记录院第一次攻势页面、1950年第6师作战图、2025年军史研究论文摘要；论文全文与部分档案原件仍待获取 |
+| 事实核验与正式时间线 | 进行中 | 已区分宏观战役分期与单位级首次接触；日期、范围和战果口径仍需核验 |
 | 正式旁白稿 | 未开始 | 先通过史料与叙事结构审查 |
 | 配音与配乐 | 未开始 | 不提前制作正式音轨 |
 | 动态分镜 | 未开始 | 以正式旁白为依据 |
@@ -170,8 +175,8 @@ ChatGPT不默认接受Codex自评，应检查实际输出。Codex应交付可查
 | 视觉决策 | 用户批准ART_DIRECTION_V1.1.md |
 | 地图审计 | 发现Yalu River与Lake Centerline三段连接；动态旧代码遗漏两段 |
 | 地图源代码 | 已更新静态与动态构建脚本，等待Codex重建 |
-| 历史研究 | 建立研究简报、来源登记、时间线和叙事结构V0.1；新增V0.2研究简报、时间线、事实矩阵与决策证据链更新 |
+| 历史研究 | 已提交V0.2阶段性研究文件；仍需获取论文全文、补充中方原始战史和韩国军史档案 |
 
 ## 10. 当前状态一句话摘要
 
-**视觉方向V1.1已获用户批准；鸭绿江水系静态与动态源代码已修正并提交，等待Codex重建和验收；第一次战役史料研究已启动，当前不进入正式旁白与完整视频制作。**
+**视觉方向V1.1已获用户批准；鸭绿江水系静态与动态源代码已修正并提交，等待Codex重建和验收；第一次战役研究已更新至V0.2，当前重点是完成地图渲染验收并继续核实10月25日首次接触与中美韩分期差异；不进入正式旁白与完整视频制作。**
