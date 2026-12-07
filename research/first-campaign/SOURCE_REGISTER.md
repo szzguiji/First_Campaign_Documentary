@@ -95,7 +95,7 @@
 ### B8. FRUS 1950, Korea, Volume VII: CIA Memorandum, 12 October 1950 — Threat of Full Chinese Communist Intervention in Korea
 链接：https://history.state.gov/historicaldocuments/frus1950v07/d665  
 状态：已查阅页面正文。  
-用途：CIA评估承认周恩来表态与中国东北部队动向，但仍判断缺乏令人信服的全面介入迹象，并认为1950年全面介入不太可能。适合解释外交警告与情报判断之间的落差，不应被误读为对中国真实意图的最终裁决。
+用途：CIA评估承认周恩来表态与中国东北部队动向，列出支持和反对中国介入的因素，最后仍判断缺乏令人信服的全面介入迹象，并认为1950年全面介入不太可能。适合解释外交警告与情报判断之间的落差，不应被误读为对中国真实意图的最终裁决。
 
 ### B9. FRUS 1950, Korea, Volume VII: Editorial Note on MacArthur's 24 October 1950 Orders
 链接：https://history.state.gov/historicaldocuments/frus1950v07/d706  
