@@ -16,10 +16,28 @@
 
 ## 动态线形与几何处理
 
-地图镜头使用原Natural Earth投影路径，城市坐标沿用第一轮。动态母题中的鸭绿江采用该数据中较长的Yalu中心线记录；没有把揭示过程解释为河流流向或部队行进。MC01地图可见阶段直接使用原始投影节点，空场概念变形阶段才使用重采样点进行形态插值。
+2026-12-07 对原始 Natural Earth Rivers + Lake Centerlines 5.0.0 Shapefile 进行字段与几何审计。name=Yalu 包含：
+- featurecla=River：一个记录，两个独立线段，分别为251与31个节点；
+- featurecla=Lake Centerline：一个记录，26个节点。
 
-三八线由纬度38°计算，非现代军事分界线。抽象时间轴没有事件日期刻度或概率数值。“终点？”“历史翻到新的阶段”等文字是原创概念文案，不是史料原话。图册边框与折页效果是当代设计，不伪装成历史档案。
+三个线段的端点相接。按原始端点连接、去掉两处重复连接点后，形成306个节点的连续路径。它们不是三条互不相关的河流，也不能把26节点的Lake Centerline当成River标签对象。
 
+地图制图规则：
+- River 线段使用蓝色实线；
+- Lake Centerline 使用蓝色虚线，不作为鸭绿江名称标签锚点；
+- MC01、MC03等需要连续路径的抽象转译使用全部三个来源线段拼接，但在真实地图阶段仍用虚线叠层标明湖泊中心线；
+- 拼接只在原始几何端点进行，不进行最近点吸附、平滑或手工补线。
+
+Natural Earth对Lake Centerline的说明指出，这类线段表示穿过湖泊的河流部分，河名标签应只放在River特征上：[Natural Earth说明](https://www.naturalearthdata.com/forums/topic/river-tapers-via-stroke-weight-attribute/)。
+
+## 海域名称说明
+
+第二轮地图主标注统一为“日本海”，不再添加无语境的“（东海）”括注。韩国外交部主张使用“东海”或与“日本海”并列；日本外交部则主张仅使用“日本海”，并以IHO S-23为依据。两者是相关政府的官方立场，不应把争议写成已获各方一致解决。
+
+- [韩国外交部：East Sea命名立场](https://www.mofa.go.kr/eng/wpge/m_5435/contents.do)
+- [日本外交部：IHO与日本海名称说明](https://www.mofa.go.jp/policy/maritime/japan/iho.html)
+
+地图采用单一主标签是版面清晰度决策；来源说明保留命名争议，不借地图设计表达主权立场。
 ## 项目内工具
 
 新增Playwright 1.65.3、greenlet 3.5.6、imageio-ffmpeg 0.8.2，仅安装在项目 `.venv/`。Playwright使用本机已有Chrome，不下载或安装系统浏览器。编码实际使用包提供的FFmpeg，版本见 `QUALITY_CHECK.json`。依赖清单见 `scripts/requirements-round02.txt`；依赖包自身许可随包保留，生成的MP4不包含可执行工具代码。
