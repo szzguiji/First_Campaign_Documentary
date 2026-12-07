@@ -91,13 +91,16 @@ ChatGPT 已更新 GitHub main 分支中的：
 - research/first-campaign/SOURCE_REGISTER.md
 - research/first-campaign/CHRONOLOGY_DRAFT.md
 - research/first-campaign/NARRATIVE_STRUCTURE_V0.1.md
+- research/first-campaign/FACT_CHECK_MATRIX_V0.1.md
+- research/first-campaign/DECISION_PROCESS_NOTE_V0.1.md
 
 当前研究重点：
 1. 中方“第一次战役”与美军官方阶段划分不同，必须并列说明；
 2. 志愿军入朝日期在中、美资料中存在口径差异；
 3. 两水洞、温井、云山/Unsan、黄草岭等事件的范围和日期需要对照；
 4. 战果统计必须统一时间范围、统计类别和来源；
-5. 继续补足韩国官方史料、原始档案和学术研究。
+5. 已建立“警告—情报评估—指挥决策”证据链，并记录毛泽东10月2日电报的中、俄档案版本争议；
+6. 继续补足韩国官方史料、原始档案和学术研究。
 
 当前研究文件是初步基线，不是正式历史脚本。部分中文网页在当前工具中无法完整打开，相关摘录已标明状态；未完整阅读的学术著作也已标明“书目核对”。
 
