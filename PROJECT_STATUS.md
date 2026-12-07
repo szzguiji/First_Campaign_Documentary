@@ -82,7 +82,7 @@ ChatGPT 已更新 GitHub main 分支中的：
 
 **注意：源代码已更新不等于渲染验收完成。** 重新生成的PNG、MP4、GIF、关键帧、质量检查和地图审计报告仍待Codex本地执行。
 
-任务说明：TASK_MAP_001.md。
+原始几何审计记录：creative/style-frames/round-02/MAP_DATA_AUDIT.md。重建与渲染任务：TASK_MAP_001.md。
 
 ## 5. 第一次战役历史研究
 
