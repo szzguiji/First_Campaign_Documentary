@@ -1,0 +1,111 @@
+{
+  "static_geometry": [
+    {
+      "level": "overview",
+      "all_source_parts_exact": true,
+      "solid_dashed_correct": true,
+      "label_on_River_vertex": true
+    },
+    {
+      "level": "regional",
+      "all_source_parts_exact": true,
+      "solid_dashed_correct": true,
+      "label_on_River_vertex": true
+    },
+    {
+      "level": "local",
+      "all_source_parts_exact": true,
+      "solid_dashed_correct": true,
+      "label_on_River_vertex": true
+    },
+    {
+      "level": "atlas",
+      "all_source_parts_exact": true,
+      "solid_dashed_correct": true,
+      "label_on_River_vertex": true
+    }
+  ],
+  "gif": [
+    {
+      "id": "MC01",
+      "decoded_frames": 80,
+      "milliseconds": 8000,
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "MC02",
+      "decoded_frames": 80,
+      "milliseconds": 8000,
+      "size": [
+        640,
+        360
+      ]
+    },
+    {
+      "id": "MC03",
+      "decoded_frames": 80,
+      "milliseconds": 8000,
+      "size": [
+        640,
+        360
+      ]
+    }
+  ],
+  "decoded_stills": [
+    {
+      "id": "MC01",
+      "frame": 90,
+      "full_size": [
+        1920,
+        1080
+      ],
+      "thumbnail": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "MC02",
+      "frame": 120,
+      "full_size": [
+        1920,
+        1080
+      ],
+      "thumbnail": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "MC03",
+      "frame": 210,
+      "full_size": [
+        1920,
+        1080
+      ],
+      "thumbnail": [
+        480,
+        270
+      ]
+    }
+  ],
+  "round_01_hashes_unchanged": 28,
+  "source_hashes": {
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.cpg": "3ad3031f5503a4404af825262ee8232cc04d4ea6683d42c5dd0a2f2a27ac9824",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.dbf": "68079fde5fde6167d0c7c4f03e498164badcc3b687a93c436278ade83882b564",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.prj": "a02a27b1d1982c8516d83398e85a3c8b1aef1713c13ef4d84d7bde17430c07c4",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.README.html": "611c5c993f7fa7495f4c78046df9d97db244533ccfd2f0f80746d27c97db9891",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shp": "f9a1cf6d9f58c0a6f182a7f25771a03e0a48026253d4484aab782b2586354d78",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.shx": "ab7b792de019d3a49ab1dd9960249c367cc94e43b8d5f577732892ec6107a3b2",
+    "assets/geodata/ne_10m_rivers_lake_centerlines/ne_10m_rivers_lake_centerlines.VERSION.txt": "30d0ad7c0f48ffeaaf390112b5b95823c7efa1da3ee5abc116eb481989340b58"
+  },
+  "offline_pages": {
+    "index.html": 56,
+    "motion/MC01.html": 2,
+    "motion/MC02.html": 2,
+    "motion/MC03.html": 2
+  }
+}

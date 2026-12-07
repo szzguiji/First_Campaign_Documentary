@@ -1,0 +1,28 @@
+MC01: forward seek 0/240
+MC01: forward seek 60/240
+MC01: forward seek 120/240
+MC01: forward seek 180/240
+MC01: reverse seek 180/240
+MC01: reverse seek 120/240
+MC01: reverse seek 60/240
+MC01: reverse seek 0/240
+MC01: 240 frames decoded; 8 seconds; deterministic seeking passed.
+MC02: forward seek 0/240
+MC02: forward seek 60/240
+MC02: forward seek 120/240
+MC02: forward seek 180/240
+MC02: reverse seek 180/240
+MC02: reverse seek 120/240
+MC02: reverse seek 60/240
+MC02: reverse seek 0/240
+MC02: 240 frames decoded; 8 seconds; deterministic seeking passed.
+MC03: forward seek 0/240
+MC03: forward seek 60/240
+MC03: forward seek 120/240
+MC03: forward seek 180/240
+MC03: reverse seek 180/240
+MC03: reverse seek 120/240
+MC03: reverse seek 60/240
+MC03: reverse seek 0/240
+MC03: 240 frames decoded; 8 seconds; deterministic seeking passed.
+Preservation, dimensions and offline links passed.

@@ -11,5 +11,15 @@
     "MC02": "折页里的半岛",
     "MC03": "未抵达的句号"
   },
-  "mapping": "All true geographic geometry uses the unchanged shared Lambert projection. Morphing states are explicitly abstract and shown without a map."
+  "hydrography": {
+    "river_feature_parts": [
+      251,
+      31
+    ],
+    "lake_centerline_feature_parts": [
+      26
+    ],
+    "stitched_path_vertices": 306
+  },
+  "mapping": "All true geographic geometry uses the unchanged shared Lambert projection. River segments are solid; the Natural Earth Lake Centerline segment is dashed. The continuous path used for abstract transitions is stitched only at shared source endpoints. Morphing states are explicitly abstract and shown without a map."
 }

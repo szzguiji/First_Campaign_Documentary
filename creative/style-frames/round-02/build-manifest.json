@@ -7,21 +7,21 @@
     "SF01-A": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 18096
+        "embedded_bytes": 18072
       },
       "bold": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 3444
+        "embedded_bytes": 3448
       },
       "serif": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 2712
+        "embedded_bytes": 2716
       }
     },
     "SF01-B": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 14924
+        "embedded_bytes": 14916
       },
       "serif": {
         "glyph_coverage": "all used characters present",
@@ -31,7 +31,7 @@
     "SF02-A": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 22844
+        "embedded_bytes": 23316
       },
       "bold": {
         "glyph_coverage": "all used characters present",
@@ -39,27 +39,27 @@
       },
       "serif": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 4808
+        "embedded_bytes": 4800
       }
     },
     "map-system/SF02-A-regional": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 21672
+        "embedded_bytes": 22464
       },
       "bold": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 4052
+        "embedded_bytes": 4056
       },
       "serif": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 2488
+        "embedded_bytes": 2536
       }
     },
     "map-system/SF02-A-local": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 22880
+        "embedded_bytes": 25176
       },
       "bold": {
         "glyph_coverage": "all used characters present",
@@ -69,14 +69,24 @@
     "SF02-B": {
       "sans": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 17656
+        "embedded_bytes": 19080
       },
       "serif": {
         "glyph_coverage": "all used characters present",
-        "embedded_bytes": 16304
+        "embedded_bytes": 16308
       }
     }
   },
   "projection": "+proj=lcc +lat_1=33 +lat_2=45 +lat_0=38 +lon_0=127.5 +datum=WGS84 +units=m +no_defs",
+  "hydrography": {
+    "river_feature_parts": [
+      251,
+      31
+    ],
+    "lake_centerline_feature_parts": [
+      26
+    ],
+    "stitched_path_vertices": 306
+  },
   "round_01_untouched": true
 }

@@ -106,7 +106,7 @@ for sr in shapefile.Reader(str(ROOT/'assets/geodata/ne_10m_rivers_lake_centerlin
     feature=record.get('featurecla')
     target=RIVERS if feature=='River' else LAKE_CENTERLINES if feature=='Lake Centerline' else None
     if target is None:
-        continue
+        raise ValueError(f'Unexpected Yalu feature class: {feature}')
     starts=list(sr.shape.parts)+[len(sr.shape.points)]
     part_counts=[]
     for i in range(len(starts)-1):
@@ -117,7 +117,12 @@ for sr in shapefile.Reader(str(ROOT/'assets/geodata/ne_10m_rivers_lake_centerlin
     meta={'name':'Yalu','featurecla':feature,'points':len(sr.shape.points),'part_points':part_counts,'bbox':list(sr.shape.bbox)}
     (river_meta if feature=='River' else lake_centerline_meta).append(meta)
 
-def stitch_paths(paths,tolerance=1e-6):
+if sorted(map(len,RIVERS)) != [31,251] or list(map(len,LAKE_CENTERLINES)) != [26]:
+    raise ValueError('Yalu source structure differs from audited Natural Earth 5.0.0')
+# Exact source vertex on River, shared by every label and camera.
+RIVER_LABEL_ANCHOR = RIVERS[0][72]
+
+def stitch_paths(paths,tolerance=0):
     """Join connected River/Lake Centerline parts without inventing geometry."""
     segments=[list(p) for p in paths if len(p)>1]
     if len(segments)!=len(paths) or not segments:

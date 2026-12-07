@@ -29,11 +29,10 @@ function one(t){
  if(m1>.001)p=G.parallel;
  if(m2>.001)p=G.river;
  if(t>5.25){p=p.map(q=>{let s=smooth((q[0]-1210)/260);return [q[0],q[1]-turn*105*s]})}
- attr('hero-line','d',path(p));attr('hero-line','stroke',color('#ab4c38','#396c7c',toRiver*(1-toAxis)));attr('hero-line','stroke-width',lerp(3,5,toRiver*(1-toAxis)));
+ attr('hero-line','d',m2>.001?G.river_parts.map(path).join(' '):path(p));attr('hero-line','stroke',color('#ab4c38','#396c7c',toRiver*(1-toAxis)));attr('hero-line','stroke-width',lerp(3,5,toRiver*(1-toAxis)));
  attr('hero-line','stroke-dasharray',t<1.65?'14 10':'none');
  attr('hero-line','clip-path',mapAlpha>.001?'url(#map-window-clip)':'none');
- opacity('hero-lake-halo-0',m2);opacity('hero-lake-centerline-0',m2);
- attr('hero-lake-halo-0','clip-path',mapAlpha>.001?'url(#map-window-clip)':'none');
+ opacity('hero-lake-centerline-0',m2);
  attr('hero-lake-centerline-0','clip-path',mapAlpha>.001?'url(#map-window-clip)':'none');
  attr('line-memory','d',path(AX));opacity('line-memory',turn*.35);
  opacity('time-year',e(t,5.1,5.55));opacity('time-conclusion',e(t,6.1,6.65));
@@ -70,8 +69,6 @@ function three(t){
  if(t>2.85)p=mix(bent,P,e(t,2.85,3.85));
  draw('time-line',p,t<1.3?e(t,0,1.15):1);opacity('time-line',1-mapIn);
  opacity('context-map',mapIn);opacity('context-header',e(t,3.9,4.35));
- let hydroReveal=e(t,5.25,6.65);
- opacity('context-lake-halo',hydroReveal);opacity('context-lake-centerline',hydroReveal);
  let z=lerp(1,1.36,zoom),center=[lerp(1080,G.camera_center[0],zoom),lerp(515,G.camera_center[1]+65,zoom)];let project=camera('context-camera',z,center,[1080,515]);
  opacity('context-38',lerp(1,.42,zoom));draw('context-river',G.river,e(t,5.25,6.65));
  opacity('context-label-38',fade(t,4.05,4.35,5.25,5.65));opacity('context-label-river',e(t,5.5,5.9));

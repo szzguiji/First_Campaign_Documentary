@@ -54,5 +54,18 @@
       "parallel": 2.3
     }
   },
+  "hydrography": {
+    "name": "Yalu",
+    "river_feature_parts": [
+      251,
+      31
+    ],
+    "lake_centerline_feature_parts": [
+      26
+    ],
+    "stitched_path_vertices": 306,
+    "symbolization": "River=solid; Lake Centerline=dashed; labels anchor to River only."
+  },
+  "sea_name_note": "Map label uses 日本海 only; the naming dispute is documented in ASSET_SOURCES.md.",
   "rule": "Uniform geographic camera scaling only; screen-space text and strokes remain stable. No invented extra detail at local level."
 }

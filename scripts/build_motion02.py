@@ -11,7 +11,7 @@ river_geo=c.stitch_paths(c.RIVERS+c.LAKE_CENTERLINES)
 if river_geo[0][0]>river_geo[-1][0]:river_geo=list(reversed(river_geo))
 river=points(river_geo);river_parts=[points(p) for p in c.RIVERS];lake_centerlines=[points(p) for p in c.LAKE_CENTERLINES]
 parallel=points([(115+i*.1,38) for i in range(241)])
-data={'river':river,'river_parts':river_parts,'lake_centerlines':lake_centerlines,'parallel':parallel,'river_anchor':list(c.project(126.15,41.05,o)),'city_pyongyang':list(c.project(125.75,39,o)),'city_seoul':list(c.project(126.9667,37.5667,o)),'camera_center':list(c.project(126.1,40.8,o)),'projection':c.PROJ,'hydrography':{'river_feature_parts':[len(p) for p in c.RIVERS],'lake_centerline_feature_parts':[len(p) for p in c.LAKE_CENTERLINES],'stitched_path_vertices':len(river_geo)},'fps':30,'frames':240}
+data={'river':river,'river_parts':river_parts,'lake_centerlines':lake_centerlines,'parallel':parallel,'river_anchor':list(c.project(*c.RIVER_LABEL_ANCHOR,o)),'city_pyongyang':list(c.project(125.75,39,o)),'city_seoul':list(c.project(126.9667,37.5667,o)),'camera_center':list(c.project(126.1,40.8,o)),'projection':c.PROJ,'hydrography':{'river_feature_parts':[len(p) for p in c.RIVERS],'lake_centerline_feature_parts':[len(p) for p in c.LAKE_CENTERLINES],'stitched_path_vertices':len(river_geo)},'fps':30,'frames':240}
 (M/'geometry.js').write_text('window.GEOMETRY='+json.dumps(data,separators=(',',':'))+';',encoding='utf-8')
 
 def path_tag(id,d='',color=RED,width=5,dash=''):
@@ -21,7 +21,6 @@ def yalu_lines(prefix,width):
     s=''.join(path_tag(f'{prefix}-river-{i}',c.path(p,o),BLUE,width) for i,p in enumerate(c.RIVERS))
     for i,p in enumerate(c.LAKE_CENTERLINES):
         d=c.path(p,o)
-        s+=path_tag(f'{prefix}-lake-halo-{i}',d,LAND,width*1.65)
         s+=path_tag(f'{prefix}-lake-centerline-{i}',d,BLUE,width*.72,'7 6')
     return s
 
@@ -36,7 +35,7 @@ b=rect(0,0,1920,1080,PAPER)
 b+=txt(98,91,'01  /  线的译法',27,INK,spacing=3)+title('main-title','一条线，不止一种意义')
 b+=group('map-window',group('map-transform',mapbody()),'clip-path="url(#map-window-clip)"')
 b+=group('map-city-labels',c.place(o,125.75,39,'平壤',20,5,INK,LAND)+c.place(o,126.9667,37.5667,'汉城',20,30,INK,LAND))
-b+=path_tag('hero-line')+path_tag('hero-lake-halo-0',c.path(c.LAKE_CENTERLINES[0],o),LAND,8)+path_tag('hero-lake-centerline-0',c.path(c.LAKE_CENTERLINES[0],o),BLUE,3.2,'7 6')+path_tag('line-memory',color='#c9c8ba',width=3)
+b+=path_tag('hero-line')+path_tag('hero-lake-centerline-0',c.path(c.LAKE_CENTERLINES[0],o),BLUE,3.2,'7 6')+path_tag('line-memory',color='#c9c8ba',width=3)
 b+=group('label-38',txt(98,410,'三八线',56,RED,'serif')+txt(102,470,'北纬38°',31,INK)+txt(102,523,'历史分界参考',28,INK)+txt(102,566,'非现代军事分界线',26,INK))
 b+=group('label-river',txt(98,410,'鸭绿江',56,BLUE,'serif')+txt(102,476,'自然水系',31,INK)+txt(102,529,'在地图上，线指向地点。',26,INK))
 b+=group('label-time',txt(98,410,'时间轴',56,RED,'serif')+txt(102,476,'抽象概念',31,INK)+txt(102,529,'在叙事中，线指向转折。',26,INK))
@@ -65,12 +64,13 @@ save('motion/MC02','折页里的半岛 · 8秒动态概念',b,'<clipPath id="map
 # MC03: the apparent full stop fails; residual type gives way to geographic context.
 year=txt(86,635,'1950',608,INK,'bold',-28,extra='id="year-master"')
 defs=f'<g id="year">{year}</g><clipPath id="year-top"><rect width="1920" height="409"/></clipPath><clipPath id="year-bottom"><rect y="433" width="1920" height="250"/></clipPath><clipPath id="year-echo"><rect y="413" width="1920" height="8"/></clipPath><clipPath id="map-area"><rect y="220" width="1920" height="712"/></clipPath>'
+defs+='<mask id="hydro-reveal" maskUnits="userSpaceOnUse" x="-3000" y="-3000" width="8000" height="8000">'+path_tag('context-river',c.path(river_geo,o),'#ffffff',16)+'</mask>'
 b=rect(0,0,1920,1080,PAPER)+txt(98,91,'03  /  未抵达的句号',27,INK,spacing=3)
 b+=group('year-scene','<use id="year-up" href="#year" clip-path="url(#year-top)"/><use id="year-down" href="#year" clip-path="url(#year-bottom)"/><use id="year-echo-1" href="#year" clip-path="url(#year-echo)" opacity=".2"/><use id="year-echo-2" href="#year" clip-path="url(#year-echo)" opacity=".1"/>')
 b+=group('end-question',txt(1555,450,'终点？',51,RED,'serif')+txt(1558,503,'概念假设',25,'#697064'))
 b+='<circle id="full-stop" cx="1480" cy="426" r="7" fill="#ab4c38"/>'
 b+=group('opening-title',txt(104,809,'战争并未结束',92,INK,'bold')+txt(108,872,'不是句号，是新的历史语境。',30,'#6c7366'))
-b+=group('context-map',group('context-camera',mapbody()+path_tag('context-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.7,'14 10')+path_tag('context-river',c.path(river_geo,o),BLUE,5)+path_tag('context-lake-halo',c.path(c.LAKE_CENTERLINES[0],o),LAND,8)+path_tag('context-lake-centerline',c.path(c.LAKE_CENTERLINES[0],o),BLUE,3.2,'7 6')),'clip-path="url(#map-area)"')
+b+=group('context-map',group('context-camera',mapbody()+path_tag('context-38',c.path([(115+i*.1,38) for i in range(241)],o),RED,2.7,'14 10')+group('context-hydrography',yalu_lines('context',5),'mask="url(#hydro-reveal)"')),'clip-path="url(#map-area)"')
 b+=path_tag('time-line',width=6)
 b+=group('context-header',txt(102,181,'同一条线，进入不同的历史语境',54,INK,'bold'))
 b+=group('context-label-38',txt(98,316,'三八线',43,RED,'serif')+txt(101,367,'历史分界参考',27,INK))
