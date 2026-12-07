@@ -80,7 +80,7 @@ for level,spec in LOD.items():
     rx,ry=c.project(126.15,41.05,o)
     labx,laby=(775,167) if level=='overview' else (1250,230) if level=='regional' else (1310,268)
     b+=group('river-label',line(rx,ry,labx+60,laby+15,BLUE,1.2)+txt(labx,laby,'鸭绿江',36,BLUE,'bold',extra=f'paint-order="stroke" stroke="{LAND}" stroke-width="8"'))
-    if level=='local':b+=group('reference-legend',txt(100,521,'鸭绿江',50,BLUE,'bold')+txt(104,575,'自然水系',32,INK)+txt(104,623,'局部尺度示意',26,INK)+txt(104,663,'保持真实位置关系',26,INK))
+    if level=='local':b+=group('reference-legend',txt(100,521,'鸭绿江',50,BLUE,'bold')+txt(104,575,'自然水系',32,INK)+txt(104,623,'实线：河流',24,INK)+txt(104,663,'虚线：湖泊中心线',23,INK)+txt(104,711,'局部尺度示意',26,INK)+txt(104,751,'保持真实位置关系',26,INK))
     else:b+=group('reference-legend',txt(100,521,'38° N',56,RED,'serif')+txt(104,575,'三八线',32,INK)+txt(104,623,'历史分界参考',26,INK)+txt(104,663,'非现代军事分界线',26,INK)+line(106,730,169,730,BLUE,4.6)+txt(192,740,'河流',26,INK)+line(106,774,169,774,BLUE,3,'stroke-dasharray="7 6"')+txt(192,784,'湖泊中心线',24,INK))
     if level=='local':b+=txt(104,789,'显示概化河道，非战术地图',22,INK)
     b+=group('orientation',lod_scale(106,839,200 if level=='overview' else 100 if level=='regional' else 50,spec['center'][1],o))
@@ -104,7 +104,7 @@ b+=group('atlas-labels',txt(726,200,'中国东北',36,INK,'serif',4)+txt(668,718
 rx,ry=c.project(126.15,41.05,o)
 b+=group('river-label',line(rx,ry,868,247,WATER,1.5)+txt(751,249,'鸭绿江',35,WATER,'serif',extra=f'paint-order="stroke" stroke="{L}" stroke-width="6"'))
 b+=group('parallel-label',txt(1480,574,'38° N',34,RED,'serif')+txt(1480,624,'三八线',32,RED,'serif'))
-b+=group('marginal-key',line(96,572,269,572,'#a3a38e')+txt(94,621,'图面说明',26,INK,'serif')+line(96,668,142,668,WATER,4)+txt(155,679,'水系',26,INK)+line(96,723,142,723,RED,2.5,'stroke-dasharray="10 7"')+txt(155,734,'38°N',26,INK)+txt(94,800,'历史分界参考',23,MUTED)+txt(94,842,'非现代',23,MUTED)+txt(94,878,'军事分界线',23,MUTED))
+b+=group('marginal-key',line(96,572,269,572,'#a3a38e')+txt(94,621,'图面说明',26,INK,'serif')+line(96,668,142,668,WATER,4)+txt(155,679,'河流',24,INK)+line(96,704,142,704,WATER,3,'stroke-dasharray="7 6"')+txt(155,715,'湖泊中心线',22,INK)+line(96,750,142,750,RED,2.5,'stroke-dasharray="10 7"')+txt(155,761,'38°N',24,INK)+txt(94,817,'历史分界参考',23,MUTED)+txt(94,852,'非现代',23,MUTED)+txt(94,886,'军事分界线',23,MUTED))
 b+=c.north(1705,218,MUTED,o)+c.scale_bar(1480,290,MUTED)
 for lon in (120,124,128,132,136):
     lo,hi=29.,47.
