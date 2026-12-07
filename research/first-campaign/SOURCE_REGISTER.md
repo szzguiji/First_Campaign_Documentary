@@ -75,7 +75,7 @@
 状态：已查阅PDF目录及有关章节摘录。  
 用途：美国陆军对温井、云山/Unsan、中国军队第一次阶段性攻势和指挥层判断的详细战史。  
 重点章节包括：The Chinese Intervene in the West（25 Oct–1 Nov 1950）；The Unsan Engagement（1–2 Nov 1950）；The Chongch'on Bridgehead（3–6 Nov 1950）；The Chinese Appraise Their First Phase Korean Action。  
-限制：作者在前言中明确说明，早期战斗记录不完整，部分叙述依赖战后采访和地形考察；使用时应与其他国家资料互校。
+限制：作者说明，韩国军方记录总体较少且有时不存在，一些美军部队记录在战斗中遗失；书中以参战者访谈、通信和军方记录相互核对，并承认资料之间存在难以调和的差异。使用时应与中、韩资料互校。
 
 ### B5. U.S. National Archives：William Stueck, Cold War International History Conference paper
 链接：https://www.archives.gov/research/foreign-policy/cold-war/conference/stueck.html  
@@ -86,6 +86,22 @@
 链接：https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-056.html  
 状态：页面摘录。  
 用途：从海军史视角观察1950年秋联合国军北进、对“圣诞节前回家”的预期及中国介入。
+
+### B7. FRUS 1950, Korea, Volume VII: The Acting Secretary of State to Certain Diplomatic and Consular Offices, 5 October 1950
+链接：https://db.history.go.kr/contemp/level.do?levelId=frus_006_0040_0980  
+状态：已查阅页面正文。  
+用途：记录美国国务院在10月5日转发的报告：周恩来在10月3日向印度大使表达了有条件的警告。它能证明美国外交系统收到过这一信息，不等于证明美国政府已确认中国作出最终出兵决定。
+
+### B8. FRUS 1950, Korea, Volume VII: CIA Memorandum, 12 October 1950 — Threat of Full Chinese Communist Intervention in Korea
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d665  
+状态：已查阅页面正文。  
+用途：CIA评估承认周恩来表态与中国东北部队动向，但仍判断缺乏令人信服的全面介入迹象，并认为1950年全面介入不太可能。适合解释外交警告与情报判断之间的落差，不应被误读为对中国真实意图的最终裁决。
+
+### B9. FRUS 1950, Korea, Volume VII: Editorial Note on MacArthur's 24 October 1950 Orders
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d706  
+状态：已查阅页面正文。  
+用途：记录麦克阿瑟10月24日解除联合国军在朝鲜北部行动限制、要求向北部边境推进的命令，以及参谋长联席会议提出的指令权限疑问。用于说明当时的政策决策环境，不用于重建具体战术行动。
+
 
 ## C. 韩国官方资料
 
@@ -163,6 +179,19 @@ RAND / Macmillan, 1960；后有Stanford University Press重印。
 书目记录：https://www.awm.gov.au/collection/LIB20146  
 状态：书目核对，未通读全书。  
 用途：早期中国介入决策研究。应与陈兼、沈志华等使用后续解密档案的研究比较，不单独作为定论。
+
+### D6. Chen Jian, “Not Yet a Revolution: Reviewing China's New Cold War Documentation”
+U.S. National Archives, Cold War International History Conference paper, 1998.  
+链接：https://www.archives.gov/research/foreign-policy/cold-war/conference/chen-jian.html  
+状态：已查阅页面正文相关段落。  
+用途：分析中国选编档案与俄罗斯解密档案之间的差异，特别是毛泽东1950年10月2日致斯大林电报的不同版本，以及这份中文稿是否真正发出的问题。它提醒研究者不要把经过选择的文件汇编视为完整档案。
+
+### D7. Shen Zhihua, “The Discrepancy between the Russian and Chinese Versions of Mao’s 2 October 1950 Message to Stalin on Chinese Entry into the Korean War: A Chinese Scholar’s Reply”
+Cold War International History Project Bulletin, Issues 8–9, Winter 1996/1997, pp.237–242.  
+链接：https://www.wilsoncenter.org/sites/default/files/media/documents/publication/CWIHPBulletin8-9_p4.pdf#page=18  
+状态：页面摘录，全文待逐页研读。  
+用途：与陈兼对同一份电报的分析进行对读。不得把陈、沈任何一方的解释直接当成已解决的最终结论。
+
 
 ## E. 地理名称与地图数据
 
