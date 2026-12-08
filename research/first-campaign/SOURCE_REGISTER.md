@@ -340,3 +340,63 @@ Cold War International History Project Bulletin, Issues 8–9, Winter 1996/1997,
 - 第126师与美陆军第31步兵团的11月6日/8日日期冲突，当前以Appleman官方战史记载的11月8日为主要依据，继续寻找原始单位日志。
 - 未取得原始电报时，应标明“官方大事记引述”，不称为已查阅原件。
 - 中方“1.5万余人”属于中方战果统计；未核实的“15,990”不使用。
+
+
+## H. 2026-12-08旁白V1.1创作重写补充来源
+
+### H1. Donggil Kim, “China’s Intervention in the Korean War Revisited”
+链接：https://fh.pku.edu.cn/docs/2018-11/20181111093239734835.pdf  
+出版信息：*Diplomatic History*, Vol. 40, No. 5, 2016。  
+状态：已直接查阅PDF正文相关章节。  
+用途：对中国介入决策的不同解释进行综述，包括边境安全、革命理念、中苏关系、苏联军事援助和国内局势等因素；文章提出自己的解释，但不代表学界共识。旁白只使用其支持的决策背景，不将单一学者论点写成唯一动机。
+
+### H2. Son Daekwon, “Domestic Instability as a Key Factor Shaping China’s Decision to Enter the Korean War”
+链接：https://www.journals.uchicago.edu/doi/10.1086/705539  
+出版信息：*The China Journal*, Vol. 83, 2020, pp. 34–57；在线发表于2019-10-10。  
+状态：已直接查阅摘要，全文受限。  
+用途：补充国内政治、经济和社会环境对中国决策过程的影响。因全文未取得，旁白不引用其细节性论证，只将其作为“出兵并非没有国内代价”的研究提示。
+
+### H3. 中华人民共和国外交部：《新中国外交历史回顾》
+链接：https://www.mfa.gov.cn/web/ziliao_674904/wjs_674919/2159_674923/200011/t20001107_7950018.shtml  
+状态：已查阅搜索结果所展示的页面正文。  
+用途：补充中国官方对1950年9月30日周恩来声明、边境安全担忧和出兵决策的回顾。属于事后官方概述，不替代同期决策档案。
+
+### H4. 中华人民共和国国防部：《两水洞遭遇战》
+链接：https://www.mod.gov.cn/gfbw/gfjy_index/js_214151/4874430.html  
+状态：已查阅页面正文搜索摘录。  
+用途：核对1950年10月25日第40军第118师在两水洞、丰下洞地区与韩国军第6师第2团前卫第3营遭遇的中方叙述，并补充当时志愿军调整部署的背景。旁白将“首战”限定为中方对志愿军入朝后首战的定义。
+
+### H5. 中国军网：《云山之战：中美王牌军首次对决》
+链接：https://www.81.cn/2020zt/2020-10/10/content_9916082.htm  
+状态：已查阅页面正文搜索摘录。  
+用途：核对第39军11月1日向云山方向发起进攻、11月2日晨攻占云山及附近地区等中方战史叙述。伤亡和缴获数字不用于旁白。
+
+### H6. Defense POW/MIA Accounting Agency: “Battle of Unsan”
+链接：https://dpaa-mil.sites.crmforce.mil/dpaaFamWebInBattleOfUnsan  
+状态：已直接查阅页面正文。  
+用途：补充美方对云山战斗的记述，包括韩国军第1师、美军骑兵第1师第8团及其撤退情况。旁白只使用战斗发生、部队身份和美军第8骑兵团遭受严重损失等宏观事实，不采用页面中的伤亡与失踪数字。
+
+### H7. U.S. Army: “History — Eighth Army”
+链接：https://8tharmy.korea.army.mil/site/about/history.asp  
+状态：已查阅页面正文。  
+用途：核对美第8集团军于1950年11月24日发动“end-of-the-war offensive”，以及11月25日中国人民志愿军全面介入改变战局的美军官方回顾。
+
+### H8. 共产党员网：《抗美援朝大事记：1950年6月—1950年12月》
+链接：https://news.12371.cn/2014/10/23/ARTI1414065228514997.shtml  
+状态：已直接查阅页面正文。  
+用途：核对1950年11月25日第二次战役开始及西线先行反击的日期。该页面同时引述11月4日彭德怀电报、11月5日毛泽东回电；这些仍属于官方大事记引文，不是本次取得的原始电报影印件。
+
+### H9. FRUS 1950, Korea, Volume VII: Wake Island Conference, 15 October 1950
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d680  
+状态：已直接查阅页面正文。  
+用途：旁白开场使用。必须说明会议记录由布莱德雷根据与会者笔记汇编，不是录音逐字稿；“正规抵抗在感恩节前结束”及“希望圣诞节前让第八集团军返回日本”是麦克阿瑟个人当时的判断与希望。
+
+### H10. FRUS 1950, Korea, Volume VII: China warning, contingency instructions, CIA assessment and 24 October orders
+来源：
+- 5 October 1950：https://db.history.go.kr/contemp/level.do?levelId=frus_006_0040_0980
+- 7 October 1950：https://history.state.gov/historicaldocuments/frus1950v07/d644
+- 9 October 1950：https://history.state.gov/historicaldocuments/frus1950v07/d648
+- 12 October 1950：https://history.state.gov/historicaldocuments/frus1950v07/d665
+- 24 October 1950：https://history.state.gov/historicaldocuments/frus1950v07/d706
+状态：均已直接查阅对应页面正文。  
+用途：把外交警告、政策预案、情报评估和战区命令分开表述。不能将“收到警告”“准备预案”写成美国政府已经确认中国必然参战。
