@@ -1,4 +1,4 @@
-# 第一次战役来源登记 V0.2
+# 第一次战役来源登记 V0.3.5
 
 状态说明：
 - “已查阅”表示已直接查看可访问的页面、PDF正文或明确摘录；
@@ -269,3 +269,74 @@ Cold War International History Project Bulletin, Issues 8–9, Winter 1996/1997,
 链接：https://www.archives.gov/research/foreign-policy/cold-war/conference/stueck.html  
 状态：已直接查阅相关段落。  
 用途：提醒研究者，即使新档案不断开放，史料仍可能不完整；档案的选择性公开、研究者既有解释框架和不同资料的形成背景都会影响历史重建。
+
+
+## G. 2026-12-08新增来源与精确核验
+
+### G1. 全国征兵网：《抗美援朝战争第一次战役》
+链接：https://www.gfbzb.gov.cn/ssts/querybyid.action?artid=819930541&item=GFZS  
+状态：已直接查阅页面正文。  
+用途：核对第42军战斗序列、第125师配属第38军、第42军主力（欠第125师）在东线、第124师和第126师的部署、赴战岭方向、11月4日第125师占领德川，以及西线清川江桥头阵地仍有部队驻守等信息。  
+限制：页面的概述段落与详细战役段落在日期和“全部撤至清川江以南”等表述上存在概括层级差异；使用详细段落时仍需与美、韩战史互校。页面“歼敌1.5万余人”为中方统计口径，不作为跨国统一统计。
+
+### G2. 中国军网：《黄草岭阻击战：抗美援朝战争首次大规模阵地防御战》
+链接：https://www.81.mil.cn/js_208592/16467589.html  
+状态：已直接查阅页面正文。  
+用途：补充第124师、第126师部署；核对1950年11月6日10时彭德怀指示第42军撤出黄草岭、11月7日实际撤出等日期。  
+限制：来源标注为《学习时报》文章，由中国军网转载；属于官方专题叙述，不是原始命令原件。团、营、连级细节在进入旁白前仍需与战史和部队档案交叉核对。
+
+### G3. 共产党员网：《抗美援朝大事记：1950年6月—1950年12月》
+链接：https://news.12371.cn/2014/10/23/ARTI1414065228514997.shtml  
+状态：已直接查阅页面正文。  
+用途：引述1950年11月4日15时彭德怀致毛泽东电报、11月5日1时毛泽东回电及11月5日22时关于第9兵团部署的电文。  
+限制：当前查阅的是官方大事记引文，不是原始电报手稿或档案影印件。旁白应使用“同意你的部署”等原文，不将其简化为“毛泽东下令休整”。
+
+### G4. U.S. Marine Corps History Division: Lynn Montross and Nicholas A. Canzona, U.S. Marine Operations in Korea, Volume III — The Chosin Reservoir Campaign
+链接：https://www.usmcu.edu/Portals/218/Montross_U_S_%20Marine%20Operations%20in%20Korea%20Vol%20lll.pdf  
+状态：已直接查阅相关章节正文。  
+用途：第六章“The Battle of Sudong”记载韩国军第26团先与第124师部队接触，陆战队第7团于11月初接替并于11月3日与第124师交战；同书还记载第5陆战团于11月4日接替韩国军第18团进入新兴谷，以及11月8日在Fusen/Pujon方向俘获一名自称属于第126师的中国士兵。  
+限制：这是美国海军陆战队官方战史，主要从美军行动与情报视角叙述；应与中国、韩国资料互校，不直接当作中方部队内部行动的完整记录。
+
+### G5. U.S. Army Center of Military History: Roy E. Appleman, South to the Naktong, North to the Yalu
+链接：https://history.army.mil/Portals/143/Images/Publications/Publication%20By%20Title%20Images/S%20PDF/CMH_Pub_20-2.pdf  
+状态：已直接查阅相关章节正文。  
+用途：
+- “The Chongch'on Bridgehead, 3–6 November 1950”记载第27英联邦旅和美军第19步兵团留在清川江以北保持桥头阵地；
+- 记载11月4日至6日桥头阵地及博川方向的战斗；
+- 记载第124师在长津湖以南与韩国军第3师和美海军陆战队第7团作战；
+- 记载第126师在Pujon水库地区担任预备，与美陆军第7步兵师有小规模接触；
+- 记载11月8日美陆军第31步兵团与后来识别为第126师第376团的部队交战。  
+限制：作者说明部分韩国军方记录缺失，且战斗中有美军记录遗失；必须与中、韩资料互校。书中有关战果和伤亡数字不得脱离统计口径单独使用。
+
+### G6. Australian War Memorial: Out in the Cold — Pakchon, 5 November 1950
+链接：https://www.awm.gov.au/visit/exhibitions/korea/operations/pakchon  
+状态：已直接查阅页面正文。  
+用途：补充英联邦第27旅、阿盖尔与萨瑟兰高地团、澳大利亚第3营（3 RAR）在博川方向的战斗；可作为西线清川江桥头阵地战事的补充视角。  
+限制：澳大利亚战争纪念馆的“第一次中国攻势”属于其自身战史分类，不直接等同于中方“第一次战役”的全部分期。该页面与Appleman对澳大利亚伤亡统计存在差异，纪录片不使用未统一的伤亡数字。
+
+### G7. FRUS 1950, Korea, Volume VII: Substance of Statements Made at Wake Island Conference on 15 October 1950
+链接：https://history.state.gov/historicaldocuments/frus1950v07/d680  
+状态：已直接查阅会议记录正文。  
+用途：会议记录由参谋长联席会议主席布莱德雷根据与会者笔记汇编；麦克阿瑟称他认为朝鲜南北的正规抵抗会在感恩节前结束，并希望圣诞节前让第八集团军返回。  
+限制：这是根据与会者笔记汇编的会议记录，不是录音逐字稿；应使用“麦克阿瑟当时判断/希望”，不扩大为所有联合国军的共同预期。
+
+### G8. Republic of Korea Ministry of National Defense, Institute for Military History: Digital Military History Archive — Korean War History Collection
+链接：https://archives.imhc.mil.kr/collection/imhc/detail?cltnSeq=489  
+状态：已直接查阅官方目录和卷册范围。  
+用途：确认《韩国战争史》第4卷《总反攻作战期》覆盖1950-09-15至1950-11-30；第5卷《中共军侵略与再反攻作战期》从1950-12-01开始。第一次战役研究应优先取得第4卷全文。  
+限制：目前确认的是官方目录、卷名和时间范围，尚未逐页获取并研读第4卷全文。
+
+### G9. U.S. Army Center of Military History: Korean War Campaigns
+链接：https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/Korean-War/  
+状态：已查阅官方页面。  
+用途：确认美国陆军UN Offensive与CCF Intervention的正式阶段边界。  
+限制：美军战役分期与中方第一次战役、韩国国家记录院第一次攻势并非同一体系。
+
+## 使用补充规则
+
+- 第124师、第126师、第125师的建制、临时配属和战区必须分开。
+- 7th Marines（美海军陆战队第7团）与7th Infantry Division（美陆军第7步兵师）必须严格区分。
+- 清川江主力撤退与江北桥头阵地继续作战必须分别表述。
+- 第126师与美陆军第31步兵团的11月6日/8日日期冲突，当前以Appleman官方战史记载的11月8日为主要依据，继续寻找原始单位日志。
+- 未取得原始电报时，应标明“官方大事记引述”，不称为已查阅原件。
+- 中方“1.5万余人”属于中方战果统计；未核实的“15,990”不使用。
