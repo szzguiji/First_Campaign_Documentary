@@ -119,6 +119,9 @@ ChatGPT 已更新 GitHub main 分支中的：
 - research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.3_FACT_GATES.md（V1.3配套史实核验、素材权利与制作闸门；未解决事项继续保留待核状态）
 - research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.4.md（吸收V1.3第二轮评审：冷开场延迟揭晓、圣诞节归属标记、战役日期底轴、云山三步信息链与真静音、冬季宿营方案剖面图、梁兴初前置、章级口播字符量目标；等待用户审阅）
 - research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.4_FACT_GATES.md（V1.4配套史实核验、来源层级、关键原文回查、素材权利与制作闸门；未解决事项继续保留待核状态）
+- research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.7.md（吸收V1.6独立审稿：重排开场、结尾17秒归期回收、云山志愿军视点与人物线、H04素材开拍闸门、东京电报证据限定）
+- research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.7_FACT_GATES.md（V1.7事实核验与制作闸门；含FRUS C 68572核验及云山材料分源）
+- research/first-campaign/DIRECTOR_PLAN_ASYMMETRY_V1.7_REVIEW_RESPONSE.md（V1.6独立审稿意见逐条处理记录）
 - research/first-campaign/ASYMMETRY_FACT_CHECK_V1.0.md（第一轮26项史实与馆藏核验；20项限定可用、3项降精度、3项暂不采用）
 - research/first-campaign/NARRATION_ASYMMETRY_V1.0.md（新主题初稿，保留）
 - research/first-campaign/NARRATION_ASYMMETRY_V1.1.md（人物与战斗叙事强化稿；新增冯树凭口述材料，恢复云山人员结局，待审）
@@ -180,7 +183,7 @@ ChatGPT 已更新 GitHub main 分支中的：
 | 正式旁白稿 | V1.8临时试读基线 | 2305字候选读法，13:20预算；逐项事实审查有条件通过，真实试读未完成 |
 | 配音与配乐 | 未开始 | 不提前制作正式音轨 |
 | 动态分镜 | 未开始 | 以正式旁白为依据 |
-| 95秒开场样片 | 未开始 | 按正片0:00—1:35真实节奏验证0:55揭晓与10月13日决策停留 |
+| 95秒开场样片 | 未开始 | 按正片0:00—1:35真实节奏验证0:45揭晓与10月13日决策停留 |
 | 完整纪录片MP4 | 未开始 | 最终交付 |
 
 ## 7. 下一步工作顺序
