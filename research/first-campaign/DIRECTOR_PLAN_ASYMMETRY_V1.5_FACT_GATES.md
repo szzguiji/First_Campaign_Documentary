@@ -291,6 +291,7 @@ SOURCE_REGISTER.md已记录退役军人事务部关于《中国人民解放军�
 - NARRATION_ASYMMETRY_V1.8_FACT_REVIEW.md
 - NARRATION_ASYMMETRY_V1.8_READTHROUGH.md
 - SOURCE_REGISTER.md
+- ASSET_RIGHTS_REGISTER.md
 - ART_DIRECTION_V1.1.md
 
 本附件是制作核验清单，不是完整史料汇编，也不是所有问题均已解决的声明。凡上述研究文件中仍标为“原件待获取”“全文待获取”“权利待核”或“日期冲突”的事项，继续保留其未解决状态。
